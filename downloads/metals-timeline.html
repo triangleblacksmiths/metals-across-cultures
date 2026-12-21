@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Metals Across Cultures</title>
+<meta name="description" content="A timeline of when cultures first used metals and began manufacturing them, across seven regions.">
+<style>
+:root{
+  --bg:#fbfaf7;--surface:#ffffff;--surface-2:#f3f1ec;
+  --text:#2b2a27;--muted:#6b6a65;--line:#d6d3cb;--accent:#185fa5;
+  --maxw:760px;
+}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#191918;--surface:#222221;--surface-2:#2b2b29;--text:#ecebe6;--muted:#a6a49c;--line:#3d3c39;--accent:#85b7eb}
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.skip{position:absolute;left:-999px;top:0;background:var(--surface);padding:8px 12px;z-index:10}
+.skip:focus{left:8px;top:8px}
+a{color:var(--accent)}
+code{background:var(--surface-2);padding:1px 5px;border-radius:4px;font-size:.9em}
+.site-header{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;max-width:var(--maxw);margin:0 auto;padding:16px 16px 8px}
+.brand{font-weight:600;color:var(--text);text-decoration:none;font-size:18px}
+#nav{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:14px}
+#nav a{color:var(--muted);text-decoration:none;display:inline-flex;align-items:center;gap:6px;padding:4px 0}
+#nav a:hover,#nav a[aria-current="page"]{color:var(--text)}
+#nav a[aria-current="page"]{font-weight:600}
+main{max-width:var(--maxw);margin:0 auto;padding:8px 16px 32px;outline:none}
+h1{font-size:30px;line-height:1.2;margin:16px 0 6px}
+h2{font-size:20px;margin:28px 0 10px}
+.lede{color:var(--muted);margin:0 0 14px}
+.sw{width:10px;height:10px;border-radius:50%;display:inline-block;flex:none}
+.controls{display:flex;flex-direction:column;gap:12px;margin:18px 0;padding:14px;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:inherit;font-size:13px;color:var(--text);background:transparent;border:1px solid var(--line);border-radius:8px;padding:5px 10px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.chip:hover{border-color:var(--muted)}
+.chip[aria-pressed="true"]{background:var(--surface-2);border-color:var(--text)}
+.row-controls{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:14px}
+.row-controls label{display:inline-flex;align-items:center;gap:6px;cursor:pointer}
+input[type="search"]{font:inherit;font-size:14px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--text);min-width:180px;flex:1}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--muted);margin:0 0 8px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.timeline{margin:8px 0}
+.row{display:grid;grid-template-columns:78px 20px minmax(0,1fr);gap:8px}
+.date{text-align:right;font-size:13px;font-weight:600;color:var(--muted);padding-top:2px}
+.rail{position:relative}
+.rail:before{content:"";position:absolute;left:9px;top:0;bottom:0;width:1px;background:var(--line)}
+.dot{position:absolute;left:4px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--c);border:2px solid var(--c)}
+.dot.u{background:var(--bg)}
+.dot.e{border-radius:1px;transform:rotate(45deg);width:10px;height:10px;left:5px}
+.body{padding-bottom:16px}
+.title{font-weight:600}
+.tag{font-size:10.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin-left:6px;color:var(--muted)}
+.tag.m{color:var(--accent)}
+.tag.e{color:#b9731a}
+.desc{margin:2px 0 0;font-size:14.5px;line-height:1.5}
+.meta{font-size:12.5px;color:var(--muted)}
+.empty{color:var(--muted);padding:12px 0}
+table{width:100%;border-collapse:collapse;font-size:14px;margin:8px 0}
+th,td{text-align:left;padding:8px 10px;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--surface-2);font-weight:600}
+.table-wrap{overflow-x:auto}
+.band{color:#fff;background:var(--c);padding:22px 20px;border-radius:12px;margin:12px 0 18px}
+.band h1{margin:0;color:#fff}
+.band a{color:#fff;opacity:.9;font-size:14px}
+.tech{padding-left:20px}
+.tech li{margin:0 0 8px}
+.pager{display:flex;justify-content:space-between;gap:12px;margin:32px 0 0;padding-top:16px;border-top:1px solid var(--line);font-size:14px}
+.site-footer{max-width:var(--maxw);margin:0 auto;padding:0 16px 32px;color:var(--muted);font-size:13px}
+.loading,.error{color:var(--muted)}
+.error{color:#c0392b}
+@media (max-width:520px){.row{grid-template-columns:62px 18px minmax(0,1fr);gap:6px}h1{font-size:25px}}
+@media print{
+  .site-header,.controls,.pager,.skip,.site-footer{display:none}
+  body{background:#fff;color:#000}
+  .row,.body{break-inside:avoid}
+  .band{background:var(--c);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+
+a.term{color:inherit;text-decoration:underline dotted var(--muted);text-underline-offset:3px}
+a.term:hover,a.term:focus-visible{color:var(--accent);text-decoration-style:solid}
+.badge{font-size:10.5px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;margin-left:6px;padding:1px 6px;border-radius:4px;background:var(--surface-2);color:var(--muted);border:1px solid var(--line)}
+details.note{margin:4px 0 0;font-size:13.5px}
+details.note summary{cursor:pointer;color:var(--accent);width:max-content}
+details.note p{margin:4px 0 0;padding:8px 10px;background:var(--surface-2);border-radius:8px;line-height:1.5}
+.glossary dt{font-weight:600;margin-top:16px;scroll-margin-top:16px}
+.glossary dd{margin:2px 0 0}
+.glossary dt.focus{background:var(--surface-2);padding:2px 8px;margin-left:-8px;border-radius:6px;border-left:3px solid var(--accent)}
+[hidden]{display:none!important}
+@media print{details.note:not([open]) p{display:block}details.note summary{display:none}}
+
+.sources{margin:6px 0 0;font-size:12.5px;color:var(--muted);line-height:1.5}
+.sources a{color:var(--accent);overflow-wrap:anywhere}
+details.note .sources{padding:0 10px 4px}
+.glossary dd .sources{margin-top:4px}
+
+#nav a.dl{border:1px solid var(--line);border-radius:8px;padding:3px 10px;color:var(--accent);margin-left:4px}
+#nav a.dl:hover{border-color:var(--accent);color:var(--accent)}
+blockquote.quote{margin:8px 0 4px;padding:8px 12px;border-left:3px solid var(--c);background:var(--surface-2);border-radius:0 8px 8px 0;font-size:14.5px;line-height:1.5}
+blockquote.quote p{margin:0;font-style:italic}
+blockquote.quote footer{margin-top:4px;font-size:12.5px;color:var(--muted)}
+blockquote.quote footer a{color:var(--accent)}
+.qctx{font-size:12.5px;color:var(--muted);margin-bottom:4px}
+@media print{#nav a.dl{display:none}}
+
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <a class="brand" href="#/">Metals Across Cultures</a>
+  <nav id="nav" aria-label="Regions"></nav>
+</header>
+<main id="main" tabindex="-1">
+  <p class="loading">Loading…</p>
+</main>
+<footer class="site-footer">
+  <p>Loading…</p>
+</footer>
+<script>window.__EMBEDDED_DATA__ = {"entries":[{"id":"near-east-copper-9000bce","year":-9000,"topic":"Copper","type":"u","region":"near-east","featured":true,"description":"Native copper cold-hammered into beads and awls (Çayönü, Anatolia)","note":"Shaped by hammering; no smelting is involved at this date."},{"id":"near-east-lead-6500bce","year":-6500,"topic":"Lead","type":"u","region":"near-east","featured":true,"description":"Lead beads at Çatalhöyük, Anatolia","note":"Whether these beads were made from smelted ore or from rare native lead is uncertain, so the date for lead metallurgy proper is debated.","debated":true},{"id":"europe-copper-5000bce","year":-5000,"topic":"Copper","type":"m","region":"europe","featured":true,"description":"Smelting from ore at Belovode, Serbia; Iran around the same time","note":"Slag and metal from Belovode and nearby sites in Serbia date to about 5000 BCE. Smelting in Iran (Tepe Yahya, Tal-i Iblis) is roughly contemporary, and scholars disagree on whether copper smelting was invented once or several times.","debated":true},{"id":"europe-gold-4600bce","year":-4600,"topic":"Gold","type":"u","region":"europe","featured":true,"description":"Worked gold ornaments in the Varna graves, Bulgaria","note":"The Varna cemetery in Bulgaria held about six kilograms of gold objects, concentrated in a few graves. It is often called the oldest large gold assemblage in the world."},{"id":"south-asia-copper-4500bce","year":-4500,"topic":"Copper","type":"m","region":"south-asia","featured":false,"description":"Lost-wax copper casting reported at Mehrgarh, Pakistan","note":"The early date for lost-wax casting rests on very few objects from Mehrgarh and is treated cautiously.","debated":true},{"id":"americas-copper-4000bce","year":-4000,"topic":"Copper","type":"u","region":"americas","featured":true,"description":"Old Copper Complex: Great Lakes peoples hammer native copper","note":"Old Copper Complex peoples of the Upper Great Lakes hammered and annealed native copper for thousands of years. No smelting is known."},{"id":"near-east-copper-4000bce","year":-4000,"topic":"Copper","type":"m","region":"near-east","featured":false,"description":"Lost-wax cast copper objects in the Nahal Mishmar hoard, Judean Desert","note":"The hoard held over 400 objects, most of copper, many of them cast. Several contain arsenic or antimony alloyed with the copper."},{"id":"europe-copper-3300bce","year":-3300,"topic":"Copper","type":"m","region":"europe","featured":false,"description":"Ötzi the Iceman carries a cast copper axe, Alps","note":"The axe blade is nearly pure copper. Lead isotope analysis points to ore from southern Tuscany."},{"id":"africa-iron-3200bce","year":-3200,"topic":"Iron","type":"u","region":"africa","featured":true,"description":"Meteoritic iron beads buried at Gerzeh, Egypt","note":"The beads were hammered from meteoritic iron. Their nickel content matches meteorites rather than smelted iron."},{"id":"near-east-silver-3000bce","year":-3000,"topic":"Silver","type":"m","region":"near-east","featured":true,"description":"Cupellation of lead ores to extract silver, Anatolia and Syria","note":"Silver rarely occurs native. This is among the earliest evidence for extracting it from lead-bearing ore."},{"id":"near-east-bronze-3000bce","year":-3000,"topic":"Bronze","type":"m","region":"near-east","featured":true,"description":"Alloying copper with arsenic, then tin (Mesopotamia, Indus Valley)","note":"The earliest bronzes were often arsenical rather than tin bronze. Tin bronze becomes common later in the third millennium BCE, and the source of early tin is poorly understood.","debated":true,"quotes":[{"context":"The Hebrew Bible credits one early figure with founding metalworking.","text":"Zillah, she also bare Tubalcain, an instructer of every artificer in brass and iron","attribution":"Genesis 4:22, King James Version","url":"https://www.blueletterbible.org/verse/kjv/gen/4/22"}],"sources":[{"title":"Blue Letter Bible, Genesis 4:22 (KJV)","url":"https://www.blueletterbible.org/verse/kjv/gen/4/22"}]},{"id":"east-asia-bronze-3000bce","year":-3000,"topic":"Bronze","type":"m","region":"east-asia","featured":false,"description":"Early copper and bronze tools in Gansu (Majiayao culture)","note":"Some scholars suggest metallurgical knowledge reached Gansu from Central Asia. Others favor local development. The question is open.","debated":true},{"id":"africa-copper-2700bce","year":-2700,"topic":"Copper","type":"m","region":"africa","featured":false,"description":"Old Kingdom Egypt mines copper in Sinai and the Eastern Desert","note":"Old Kingdom expeditions to Wadi Maghara in Sinai are recorded in rock inscriptions."},{"id":"near-east-gold-2600bce","year":-2600,"topic":"Gold","type":"m","region":"near-east","featured":false,"description":"Gold, silver and electrum craftwork in the Royal Cemetery of Ur","note":"The tombs at Ur date to about 2600 to 2500 BCE and include the headdress of the woman known as Queen Puabi."},{"id":"south-asia-bronze-2500bce","year":-2500,"topic":"Bronze","type":"m","region":"south-asia","featured":false,"description":"Indus craftspeople cast the Mohenjo-daro Dancing Girl by lost-wax","note":"The figurine is about 10 centimeters tall and was found at Mohenjo-daro in the 1920s."},{"id":"americas-gold-2000bce","year":-2000,"topic":"Gold","type":"u","region":"americas","featured":true,"description":"Hammered gold at Jiskairumoko near Lake Titicaca; Chavín goldwork follows","note":"Radiocarbon dates from the associated site place the beads at about 2100 BCE, among the earliest known gold in the Americas."},{"id":"europe-tin-2000bce","year":-2000,"topic":"Tin","type":"e","region":"europe","featured":false,"description":"Tin from Cornwall and the Erzgebirge feeds bronze alloying across Europe","note":"When Cornish tin exploitation began is uncertain. Erzgebirge (Ore Mountains) tin was also used.","debated":true},{"id":"south-asia-copper-2000bce","year":-2000,"topic":"Copper","type":"m","region":"south-asia","featured":false,"description":"Gangetic Copper Hoards of tools and harpoons across northern India","note":"The Copper Hoards include flat axes, harpoons and human-shaped figures. How they relate to known cultures is debated.","debated":true},{"id":"near-east-tin-1900bce","year":-1900,"topic":"Tin","type":"e","region":"near-east","featured":false,"description":"Assyrian merchants at Kanesh (Kültepe) carry tin to Anatolia for bronze","note":"Clay tablets from Kanesh record Assyrian merchants shipping tin and textiles. The tin's ultimate source is unknown, with Central Asia and Iran proposed."},{"id":"east-asia-bronze-1700bce","year":-1700,"topic":"Bronze","type":"m","region":"east-asia","featured":true,"description":"Piece-mold casting of ritual vessels at Erlitou, then Shang","note":"Erlitou foundry remains show piece-mold casting. Whether Erlitou was the Xia dynasty is debated, but the metalwork is not in question."},{"id":"scandinavia-bronze-1700bce","year":-1700,"topic":"Bronze","type":"m","region":"scandinavia","featured":true,"description":"Nordic Bronze Age: imported copper and tin cast into sun-chariots, lurs and weapons","note":"Lead isotope studies trace much of the copper to southern and central Europe, including the Alps and Iberia. Scandinavia has almost no usable ore of its own."},{"id":"near-east-iron-1400bce","year":-1400,"topic":"Iron","type":"m","region":"near-east","featured":true,"description":"Regular iron smelting, Hittite Anatolia and nearby Near East","note":"Older accounts credit the Hittites with a monopoly on ironworking. Most scholars now reject that. Iron stayed rare and costly in this period.","debated":true},{"id":"scandinavia-bronze-1400bce","year":-1400,"topic":"Bronze","type":"m","region":"scandinavia","featured":false,"description":"Trundholm sun chariot, Denmark: cast bronze with gold foil","note":"Found in a bog on Zealand in 1902. The disc was cast in bronze and covered with gold foil on one face."},{"id":"africa-iron-1323bce","year":-1323,"topic":"Iron","type":"u","region":"africa","featured":false,"description":"Tutankhamun is buried with a dagger of meteoritic iron","note":"X-ray analysis in 2016 found nickel and cobalt in the blade consistent with a meteorite."},{"id":"south-asia-iron-1300bce","year":-1300,"topic":"Iron","type":"m","region":"south-asia","featured":true,"description":"Early iron smelting in the Ganges plains and Deccan","note":"Sites such as Malhar and Raja Nala ka Tila have been dated as early as 1800 to 1000 BCE. Not all scholars accept the earliest dates.","debated":true},{"id":"near-east-iron-1200bce","year":-1200,"topic":"Iron","type":"e","region":"near-east","featured":false,"description":"Iron spreads across the eastern Mediterranean as Late Bronze Age networks collapse (causes debated)","note":"Why iron spread so widely after 1200 BCE is argued. Disrupted tin supplies and gradual improvements in making steel from iron are both proposed.","debated":true},{"id":"east-asia-bronze-1200bce","year":-1200,"topic":"Bronze","type":"m","region":"east-asia","featured":false,"description":"Shang foundries cast huge ritual vessels, such as the Houmuwu ding of about 830 kg","note":"The vessel was found at Anyang in 1939. It was formerly called the Simuwu ding, and weighs about 832 kilograms."},{"id":"east-asia-bronze-1200bce-2","year":-1200,"topic":"Bronze","type":"m","region":"east-asia","featured":false,"description":"Sanxingdui, Sichuan: monumental bronze masks and a bronze tree","note":"The sacrificial pits were found in 1986. The culture left no known writing, so its identity and connections remain unclear."},{"id":"scandinavia-bronze-1000bce","year":-1000,"topic":"Bronze","type":"m","region":"scandinavia","featured":false,"description":"Lost-wax cast bronze lurs, paired horns made across Denmark and southern Sweden","note":"Lurs are usually found in pairs in bogs, probably as offerings. The Brudevælte hoard on Zealand, found in 1797, held six."},{"id":"east-asia-bronze-1000bce","year":-1000,"topic":"Bronze","type":"m","region":"east-asia","featured":false,"description":"Bronze Age begins on the Korean peninsula","note":"Estimates for the start of Korea's Bronze Age range from about 1300 to 800 BCE, depending on region and scholar.","debated":true},{"id":"americas-gold-900bce","year":-900,"topic":"Gold","type":"m","region":"americas","featured":false,"description":"Chavín de Huantar goldsmiths solder and emboss sheet gold","note":"Chavín smiths worked gold by hammering, embossing and soldering sheet metal."},{"id":"africa-iron-800bce","year":-800,"topic":"Iron","type":"m","region":"africa","featured":true,"description":"Smelting in West and Central Africa (Termit, Nok), independently developed","note":"Some early radiocarbon dates from Niger, Nigeria and Cameroon are disputed because of possible old-wood or contamination problems. Whether sub-Saharan iron smelting arose independently or arrived from the north is argued.","debated":true},{"id":"europe-iron-800bce","year":-800,"topic":"Iron","type":"m","region":"europe","featured":false,"description":"Hallstatt culture adopts iron in central Europe; La Tène follows around 450 BCE","note":"Hallstatt is named for a site in Austria and La Tène for one in Switzerland. Both names are used for periods of the European Iron Age."},{"id":"europe-bronze-and-iron-700bce","year":-700,"topic":"Bronze and iron","type":"e","region":"europe","featured":true,"description":"Hesiod's Works and Days describes an Age of Bronze that came before iron.","note":"Hesiod's ages of man belong to myth, not history. He laments that he lives in the Age of Iron, a time of toil and hardship.","sources":[{"title":"Theoi, Hesiod, Works and Days (Evelyn-White translation)","url":"https://theoi.com/Text/HesiodWorksDays.html"},{"title":"Wikisource, Works and Days (Evelyn-White)","url":"https://en.wikisource.org/wiki/Hesiod,_the_Homeric_Hymns_and_Homerica/Works_and_Days"},{"title":"Wikipedia, Works and Days","url":"https://en.Wikipedia.com/wiki/Works_and_Days"}],"quotes":[{"text":"Their armour was of bronze, and their houses of bronze, and of bronze were their implements: there was no black iron.","attribution":"Hesiod, Works and Days (about 700 BCE), translated by H. G. Evelyn-White (1914)","url":"https://theoi.com/Text/HesiodWorksDays.html"}]},{"id":"africa-iron-600bce","year":-600,"topic":"Iron","type":"m","region":"africa","featured":false,"description":"Kushite iron-working grows at Meroë, Sudan, marked by huge slag heaps","note":"The old label \"Birmingham of Africa\" is criticized as overstating Meroë's output. The date of its iron industry is also debated.","debated":true},{"id":"americas-platinum-600bce","year":-600,"topic":"Platinum","type":"m","region":"americas","featured":false,"description":"La Tolita-Tumaco (Ecuador, Colombia) sinter gold-platinum alloys","note":"Platinum melts far above the temperature of ancient furnaces. Smiths fused grains of platinum and gold, then hammered the result."},{"id":"scandinavia-iron-500bce","year":-500,"topic":"Iron","type":"m","region":"scandinavia","featured":true,"description":"Bog-iron bloomery smelting begins in Denmark and southern Scandinavia","note":"Early production was small and local. Larger-scale production developed in later centuries."},{"id":"east-asia-cast-iron-500bce","year":-500,"topic":"Cast iron","type":"m","region":"east-asia","featured":true,"description":"Blast-furnace cast iron in China, about 1,700 years before Europe","note":"The earliest cast iron dates vary by site, roughly from the sixth to the fifth century BCE."},{"id":"europe-silver-483bce","year":-483,"topic":"Silver","type":"e","region":"europe","featured":false,"description":"Laurion silver mines fund the Athenian fleet that fights at Salamis","note":"Ancient writers say a rich silver strike at Laurion led Themistocles to persuade Athens to build a fleet."},{"id":"east-asia-bronze-433bce","year":-433,"topic":"Bronze","type":"m","region":"east-asia","featured":false,"description":"Marquis Yi of Zeng is buried with 65 cast bronze bells","note":"The tomb at Suizhou, Hubei, was excavated in 1978. The bell set can play a wide range of notes."},{"id":"africa-bronze-and-gold-430bce","year":-430,"topic":"Bronze and gold","type":"e","region":"africa","featured":false,"description":"Herodotus reports a story that, among the 'Ethiopians' south of Egypt, bronze was rarer than gold.","note":"Herodotus relays a tale about envoys sent to the 'long-lived Ethiopians', the Greek name for peoples south of Egypt. It is a traveler's story, not evidence of local metal supplies, and is treated as a legend.","sources":[{"title":"Lexundria, Herodotus, Histories 3.23 (Macaulay translation)","url":"https://lexundria.com/hdt/3.23/mcly"},{"title":"Elpenor, Herodotus, History Book 3 (Macaulay translation)","url":"https://www.ellopos.net/elpenor/greek-texts/ancient-greece/herodotus/history-3.asp?pg=13"}],"quotes":[{"text":"there all were bound in fetters of gold. Now among these Ethiopians bronze is the rarest and most precious of all things.","attribution":"Herodotus, Histories 3.23 (about 430 BCE), translated by G. C. Macaulay","url":"https://lexundria.com/hdt/3.23/mcly"}]},{"id":"south-asia-steel-300bce","year":-300,"topic":"Steel","type":"m","region":"south-asia","featured":true,"description":"Wootz crucible steel produced in southern India","note":"Remains of crucible steel making come from sites in Tamil Nadu, including Kodumanal. The date of its first appearance is debated, and crucible steel traditions also existed in Central Asia.","debated":true},{"id":"east-asia-iron-300bce","year":-300,"topic":"Iron","type":"m","region":"east-asia","featured":false,"description":"Bronze and iron arrive together in Japan with the Yayoi culture","note":"Iron tools in early Yayoi Japan were largely imported. Local smelting came later, and large-scale production is usually placed in the sixth century CE or after."},{"id":"east-asia-iron-300bce-mencius","year":-300,"topic":"Iron","type":"e","region":"east-asia","featured":false,"description":"The philosopher Mencius takes it for granted that farmers plough with iron shares.","note":"Mencius lived in the fourth and third centuries BCE. James Legge's commentary says the plough share, originally of wood, had come to be made of iron by Mencius's time.","sources":[{"title":"Sacred Texts, The Works of Mencius, Book 3 (Legge translation)","url":"https://sacred-texts.com/cfu/menc/menc10.htm"},{"title":"Chinese Text Project, Mengzi, Teng Wen Gong I (with Legge translation)","url":"https://ctext.org/mengzi/teng-wen-gong-i"}],"quotes":[{"text":"Does Hsü cook his food in boilers and earthenware pans, and does he plough with an iron share?","attribution":"Mencius, Teng Wen Gong I, translated by James Legge (1861)","url":"https://sacred-texts.com/cfu/menc/menc10.htm"}]},{"id":"south-asia-metals-300bce-arthashastra","year":-300,"topic":"Copper, lead, tin and bronze","type":"e","region":"south-asia","featured":false,"debated":true,"description":"The Arthashastra describes a state official who oversees the manufacture of metals.","note":"Tradition ties the text to the period 321 to 296 BCE and to Kautilya. Its date and authorship are debated, and the preface to one edition lists arguments that it is not Kautilya's own work.","sources":[{"title":"Wisdomlib, Kautilya Arthashastra (Shamasastry translation), Book 2","url":"https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc366058.html"},{"title":"Wisdomlib, Kautilya Arthashastra, preface to the third edition","url":"https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc365575.html"},{"title":"Swaveda, Arthashastra, Book 2, Chapter XVII (Shamasastry 1915)","url":"https://www.swaveda.com/texts/arthashastra/47/"}],"quotes":[{"text":"The superintendent of metals shall carry on the manufacture of copper, lead, tin, ...","attribution":"Kautilya, Arthashastra, Book 2, translated by R. Shamasastry (1915)","url":"https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc366058.html"}]},{"id":"east-asia-iron-119bce","year":-119,"topic":"Iron","type":"e","region":"east-asia","featured":false,"description":"Han state takes control of iron and salt production","note":"The policy was debated in the Discourses on Salt and Iron of 81 BCE."},{"id":"europe-copper-bronze-and-iron-55bce","year":-55,"topic":"Copper, bronze and iron","type":"e","region":"europe","featured":true,"description":"Lucretius sketches the order in which weapons and tools were made: stone, then copper, then iron.","note":"Lucretius, who died around 55 BCE, is believed to be the first to propose a succession of stone, then copper and bronze, then iron. He appears to treat copper and bronze as the same.","sources":[{"title":"Perseids, Lucretius, De Rerum Natura (W. E. Leonard translation, 1916)","url":"https://cts.perseids.org/read/latinLit/phi0550/phi001/perseus-eng1/5.1194-6.323"},{"title":"Wikipedia, Lucretius","url":"https://en.wikipedia.org/wiki/Lucretius"}],"quotes":[{"text":"Thereafter force of iron / And copper discovered was; and copper's use / Was known ere iron's, since more tractable / Its nature is and its abundance more.","attribution":"Lucretius, De Rerum Natura, Book V (about 55 BCE), translated by William Ellery Leonard (1916)","url":"https://cts.perseids.org/read/latinLit/phi0550/phi001/perseus-eng1/5.1194-6.323"}]},{"id":"europe-brass-1bce","year":-1,"topic":"Brass","type":"m","region":"europe","featured":true,"description":"Copper and zinc ore cemented into brass by Romans","note":"Brass was used for Roman coins from the reforms of Augustus, around 23 BCE."},{"id":"africa-steel-1ce","year":1,"topic":"Steel","type":"m","region":"africa","featured":false,"description":"Haya furnaces near Lake Victoria reportedly make carbon steel with preheated air (dating debated)","note":"The claim comes from experiments and fieldwork by Peter Schmidt and Donald Avery in the 1970s. Both the dating and the interpretation have been challenged.","debated":true},{"id":"europe-gold-silver-100ce","year":100,"topic":"Gold, silver","type":"m","region":"europe","featured":false,"description":"Romans run hydraulic mining at scale in Iberia","note":"Las Médulas in northwestern Spain is the best-known Roman gold mine. Water was brought by long aqueducts to wash away rock."},{"id":"americas-gold-300ce","year":300,"topic":"Gold","type":"m","region":"americas","featured":false,"description":"Moche goldsmiths at Sipán gild copper and cast gold, silver and copper masterworks","note":"The royal tomb at Sipán, Peru, was found intact in 1987."},{"id":"scandinavia-gold-400ce","year":400,"topic":"Gold","type":"m","region":"scandinavia","featured":false,"description":"Gold bracteates and the Gallehus horns, made from gold of Roman origin","note":"The two Gallehus horns were found in 1639 and 1734 and stolen and melted down in 1802. Only copies survive."},{"id":"south-asia-iron-400ce","year":400,"topic":"Iron","type":"m","region":"south-asia","featured":false,"description":"Delhi Iron Pillar: a forge-welded wrought iron column of over six tonnes","note":"The pillar is usually dated by its inscription to the Gupta period. Its resistance to rust is attributed to phosphorus-rich iron and a protective surface layer."},{"id":"east-asia-steel-550ce","year":550,"topic":"Steel","type":"m","region":"east-asia","featured":false,"description":"Tatara furnaces make tamahagane steel for Japanese swords (from about the 6th century)","note":"Sources vary on when tatara smelting began, and the method matured over the medieval period.","debated":true},{"id":"americas-copper-600ce","year":600,"topic":"Copper","type":"m","region":"americas","featured":true,"description":"West Mexico adopts copper and silver working via sea contact with the Andes","note":"Parallels in technique suggest contact by sea between the Andes and West Mexico. This is an inference, not a documented connection, and some scholars question it.","debated":true},{"id":"americas-bronze-700ce","year":700,"topic":"Bronze","type":"m","region":"americas","featured":true,"description":"Andean arsenical bronze (Wari, Tiwanaku); tin bronze under the Inca","note":"Wari and Tiwanaku bronzes used arsenical copper. Tin bronze spread later and was standard under the Inca."},{"id":"scandinavia-silver-793ce","year":793,"topic":"Silver","type":"e","region":"scandinavia","featured":false,"description":"Viking Age begins; Arab dirhams arrive via Volga routes and circulate as hacksilver","note":"793 CE, the raid on Lindisfarne, is the traditional start of the Viking Age. Gotland alone has produced tens of thousands of dirhams."},{"id":"scandinavia-steel-800ce","year":800,"topic":"Steel","type":"m","region":"scandinavia","featured":true,"description":"Viking smiths pattern-weld blades; imported Frankish Ulfberht swords use high-carbon steel","note":"About 170 Ulfberht swords survive, dating from roughly the ninth to eleventh centuries. Where each was made is debated, and many later copies are of poorer steel.","debated":true},{"id":"africa-bronze-900ce","year":900,"topic":"Bronze","type":"m","region":"africa","featured":false,"description":"Igbo-Ukwu, Nigeria: lost-wax cast leaded bronze of great complexity","note":"Found in 1938 and excavated by Thurstan Shaw in 1959 and 1960. The finds date to about the ninth century."},{"id":"americas-copper-900ce","year":900,"topic":"Copper","type":"m","region":"americas","featured":false,"description":"Sicán smelters in northern Peru make arsenical bronze in bulk","note":"The Sicán culture was centered at Batán Grande. Smelting there is documented in the archaeological record on an industrial scale."},{"id":"scandinavia-iron-1000ce","year":1000,"topic":"Iron","type":"m","region":"scandinavia","featured":false,"description":"Mästermyr tool chest, Gotland: a Viking smith's complete toolkit","note":"Found in a bog on Gotland in 1936. The chest held over 200 tools and objects."},{"id":"east-asia-iron-1078ce","year":1078,"topic":"Iron","type":"m","region":"east-asia","featured":false,"description":"Song dynasty iron output estimated above 100,000 tonnes a year (estimates vary)","note":"Robert Hartwell's estimate of about 125,000 tonnes is contested, and other estimates are lower. Either way, output was exceptional for the time.","debated":true},{"id":"south-asia-zinc-1100ce","year":1100,"topic":"Zinc","type":"m","region":"south-asia","featured":true,"description":"Zinc distilled at Zawar, Rajasthan, the first large-scale zinc production","note":"Dates for the earliest distillation at Zawar vary, and some scholars propose earlier ones.","debated":true},{"id":"scandinavia-iron-1150ce","year":1150,"topic":"Iron","type":"m","region":"scandinavia","featured":false,"description":"Lapphyttan, Sweden: among Europe's earliest known blast furnaces","note":"Lapphyttan, near Norberg, operated roughly from 1150 to 1350."},{"id":"africa-brass-1200ce","year":1200,"topic":"Brass","type":"m","region":"africa","featured":false,"description":"Ife and later Benin cast portrait heads and plaques in brass and copper alloys","note":"Ife heads date from roughly the twelfth to fifteenth centuries. Benin plaques are mostly sixteenth and seventeenth century, made partly from European brass imported by Portuguese traders."},{"id":"scandinavia-gold-and-iron-1270ce","year":1270,"topic":"Gold and iron","type":"e","region":"scandinavia","featured":false,"description":"The Poetic Edda preserves the Lay of Völund, a legend of a master smith.","note":"The Lay of Völund survives complete only in the Codex Regius, a thirteenth-century Icelandic manuscript. The smith's legend is older and was known in Anglo-Saxon England.","sources":[{"title":"Sacred Texts, The Poetic Edda, Völundarkvitha (Bellows translation)","url":"https://sacred-texts.com/neu/poe/poe17.htm"},{"title":"Open Book Publishers, The Poetic Edda, Vǫlundarkviða","url":"https://books.openbookpublishers.com/10.11647/obp.0308/ch10.xhtml"}],"quotes":[{"text":"Red gold he fashioned with fairest gems, / And rings he strung on ropes of bast;","attribution":"Völundarkviða (Lay of Völund), Poetic Edda, translated by Henry Adams Bellows","url":"https://sacred-texts.com/neu/poe/poe17.htm"}]},{"id":"scandinavia-copper-1288ce","year":1288,"topic":"Copper","type":"m","region":"scandinavia","featured":true,"description":"First written record of the great Falun copper mine, Sweden","note":"The record is a charter that includes one of the oldest known documents of share ownership in a mining company."},{"id":"africa-gold-1324ce","year":1324,"topic":"Gold","type":"e","region":"africa","featured":false,"description":"Mansa Musa of Mali's pilgrimage displays West African gold wealth","note":"Contemporary Arab writers report that Mansa Musa's gifts in Cairo lowered the price of gold for years."},{"id":"europe-iron-1400ce","year":1400,"topic":"Iron","type":"m","region":"europe","featured":false,"description":"Blast furnaces spread across western Europe, making cast iron routine","note":"Blast furnaces appeared earlier in places such as Sweden but became common across western Europe by the fifteenth century."},{"id":"south-asia-zinc-1400ce","year":1400,"topic":"Zinc","type":"m","region":"south-asia","featured":false,"description":"Bidriware: zinc-alloy objects with silver inlay develops at Bidar in the Deccan","note":"The Bidar craft is named for its city. Objects are darkened with a soil treatment and inlaid with silver."},{"id":"americas-bronze-1450ce","year":1450,"topic":"Bronze","type":"m","region":"americas","featured":false,"description":"The Inca Empire standardizes tin bronze for tools and weapons","note":"Inca expansion began in the 1430s. Tin for bronze came from sources in the southern Andes."},{"id":"east-asia-zinc-1500ce","year":1500,"topic":"Zinc","type":"m","region":"east-asia","featured":false,"description":"Large-scale zinc smelting in Ming China","note":"Chinese metallic zinc, called tutenag in Europe, was exported by sea in the seventeenth century."},{"id":"americas-gold-and-silver-1520ce","year":1520,"topic":"Gold and silver","type":"e","region":"americas","featured":true,"description":"Albrecht Dürer sees Aztec gold and silver treasure on display in Brussels.","note":"Dürer wrote his diary entry on 27 August 1520. The treasure had been sent by Hernán Cortés to Charles V. The Met notes that the cartwheels of gold and silver and the other precious pieces were later melted down.","sources":[{"title":"The History Blog, Dürer's diary entry and Aztec gold (19th-century English translation)","url":"https://www.thehistoryblog.com/?p=61616"},{"title":"Metropolitan Museum of Art, Gold of the Indies","url":"https://www.metmuseum.org/toah/hd/ingd/hd_ingd.htm"},{"title":"German History Intersections, Dürer's response to viewing Aztec gold (1520)","url":"https://germanhistory-intersections.org/en/germanness/ghis:document-275"}],"quotes":[{"text":"A sun all of gold, a whole fathom broad, and a moon, too, of silver, of the same size","attribution":"Albrecht Dürer, diary of his journey to the Netherlands, 27 August 1520 (19th-century English translation)","url":"https://www.thehistoryblog.com/?p=61616"}]},{"id":"americas-silver-1545ce","year":1545,"topic":"Silver","type":"e","region":"americas","featured":false,"description":"Potosí, Bolivia, opens and the colonial silver boom reshapes world trade","note":"Mining at Cerro Rico relied on forced Indigenous labor under the mita system. Mercury amalgamation was introduced in 1572."},{"id":"europe-de-re-metallica-1556ce","year":1556,"topic":"All metals","type":"e","region":"europe","featured":true,"description":"Georgius Agricola's De re metallica sets out mining and smelting in twelve books.","note":"The book was published a year after Agricola's death, and remained a standard treatise on mining and smelting for more than a century. The English translation by Herbert and Lou Henry Hoover appeared in 1912.","sources":[{"title":"Project Gutenberg, De Re Metallica (Hoover translation, 1912)","url":"https://gutenberg.org/cache/epub/38015/pg38015-images.html"},{"title":"e-rara, De re metallica, page text (Hoover translation)","url":"https://www.e-rara.ch/ebs/content/pagetext/28966227"},{"title":"Wikipedia, De re metallica","url":"https://Www.Wikipedia.org/wiki/De_re_metallica"}],"quotes":[{"text":"If we remove metals from the service of man, all methods of protecting and sustaining health and more carefully preserving the course of life are done away with.","attribution":"Georgius Agricola, De re metallica, Book I (1556), translated by Herbert and Lou Henry Hoover (1912)","url":"https://www.e-rara.ch/ebs/content/pagetext/28966227"}]},{"id":"scandinavia-silver-1623ce","year":1623,"topic":"Silver","type":"m","region":"scandinavia","featured":false,"description":"Kongsberg silver mine opens in Norway","note":"The mine operated until 1957."},{"id":"scandinavia-iron-1650ce","year":1650,"topic":"Iron","type":"e","region":"scandinavia","featured":false,"description":"Sweden becomes Europe's leading exporter of bar iron"},{"id":"europe-iron-1709ce","year":1709,"topic":"Iron","type":"m","region":"europe","featured":false,"description":"Abraham Darby smelts iron with coke at Coalbrookdale, England","note":"Wider adoption of coke smelting took decades."},{"id":"europe-steel-1856ce","year":1856,"topic":"Steel","type":"m","region":"europe","featured":true,"description":"Bessemer process makes steel cheaply at industrial scale","note":"William Kelly in the United States claimed to have developed a similar process independently."},{"id":"europe-aluminium-1886ce","year":1886,"topic":"Aluminium","type":"m","region":"europe","featured":true,"description":"Hall-Héroult electrolysis, independently by Hall in the US and Héroult in France","note":"Aluminium was first isolated in 1825 but remained expensive until electrolysis made it cheap."}],"regions":[{"id":"near-east","name":"Near East and Anatolia","short":"Near East","color":"#BA7517","intro":"The Near East and Anatolia hold the oldest evidence of metal use anywhere. Early farming communities at sites such as Çayönü cold-hammered native copper by about 9000 BCE, and by the fifth millennium BCE smelters in Iran and the Levant were extracting copper from ore. Bronze and early iron followed in the same region, driven by long-distance trade in tin.","techniques":[{"title":"Lost-wax casting.","text":"The Nahal Mishmar hoard shows copper cast around wax models by about 4000 BCE."},{"title":"Alloying.","text":"Arsenical bronze came first. Tin bronze followed once tin routes through Afghanistan and Anatolia opened."},{"title":"Cupellation.","text":"Lead ore is heated in a current of air, leaving silver behind."},{"title":"Iron.","text":"Hittite and neighboring smiths worked iron in quantity from about 1400 BCE."}],"whyItMattered":"Bronze Age states depended on tin supply lines that ran for thousands of kilometers. Disruption of that network is one proposed factor in the collapse of the Late Bronze Age around 1200 BCE, a link historians still debate.","summary":{"firstUse":"~9000 BCE: native copper","firstManufacture":"~5000 BCE: copper smelting (Iran)","notable":"Silver cupellation, bronze, early large-scale iron"}},{"id":"europe","name":"Europe","short":"Europe","color":"#378ADD","intro":"Europe's metal story begins in the Balkans, where Vinča-culture communities were smelting copper by about 5000 BCE and the Varna cemetery holds the oldest large collection of worked gold. Later cultures spread bronze and then iron across the continent, Greeks and Romans organized mining on an industrial scale, and the Industrial Revolution rebuilt iron and steel production. Scandinavia has its own page.","techniques":[{"title":"Mountain copper.","text":"Ötzi's axe (about 3300 BCE) was cast from copper smelted in what is now Tuscany."},{"title":"Roman mining.","text":"Hydraulic methods moved water through mountains to expose gold and wash ore."},{"title":"Coke smelting.","text":"Darby's method in 1709 freed ironmaking from dependence on charcoal."},{"title":"Electrolysis.","text":"Aluminium, once rarer than gold, became cheap after 1886."}],"whyItMattered":"Late medieval blast furnaces, coke smelting and Bessemer steel turned iron from a craft material into the base of an industrial economy.","summary":{"firstUse":"~4600 BCE: gold (Varna)","firstManufacture":"~5000 BCE: copper smelting (Balkans)","notable":"Brass, coke iron, Bessemer steel, aluminium"}},{"id":"scandinavia","name":"Scandinavia and the Viking world","short":"Scandinavia","color":"#639922","intro":"Scandinavia has little native copper or tin, so Bronze Age Scandinavians imported nearly all their metal from central Europe and beyond, then cast it into striking objects such as the Trundholm sun chariot and the bronze lurs. Iron changed that. From about 500 BCE smiths smelted local bog iron, and by the Viking Age iron tools, weapons and ship fittings were everywhere. Silver arrived by trade, and later Sweden and Norway became major mining powers.","techniques":[{"title":"Bog-iron bloomeries.","text":"Iron-rich bog ore was smelted in small clay furnaces to produce a spongy bloom, then hammered into bars."},{"title":"Pattern welding.","text":"Smiths twisted and forged iron rods of differing carbon content together into patterned sword blades."},{"title":"Ulfberht swords.","text":"Blades inscribed +VLFBERH+T were made in Frankish lands, not Scandinavia, and some used unusually high-carbon steel. Vikings prized and imported them."},{"title":"Hacksilver economy.","text":"Coins and jewelry were cut up and weighed as currency, much of it Arab silver."},{"title":"Clinker ships.","text":"Vessels such as the Gokstad ship were held together with thousands of iron rivets."}],"whyItMattered":"Swedish copper from Falun and bar iron from the Bergslagen district made Scandinavia a key metal supplier to early modern Europe, helping to fund Sweden's seventeenth-century military power.","summary":{"firstUse":"Bronze Age imports from ~1700 BCE","firstManufacture":"~1700 BCE: bronze casting; ~500 BCE: bog iron","notable":"Ulfberht-era steel, Falun copper, Swedish bar iron"}},{"id":"africa","name":"Africa","short":"Africa","color":"#D85A30","intro":"Africa shows both early adoption and independent invention. Egypt mined copper in Sinai and gold in Nubia, and used meteoritic iron for rare ceremonial objects. South of the Sahara, iron smelting appears by about 800 BCE in West and Central Africa and soon after in the Great Lakes region. Many archaeologists argue it arose independently rather than spreading from the Near East, though the question remains debated.","techniques":[{"title":"Forced-draft bloomeries.","text":"African furnaces used bellows and tuyères to reach smelting temperatures."},{"title":"Lost-wax casting.","text":"Igbo-Ukwu, Ife and Benin produced some of the finest cast metalwork anywhere."},{"title":"Gold trade.","text":"Trans-Saharan routes carried West African gold north for centuries. Mapungubwe and Great Zimbabwe also traded gold toward the Indian Ocean."},{"title":"Haya steel.","text":"Furnaces in Tanzania reportedly used preheated air to reach carbon steel. The dating is disputed."}],"whyItMattered":"Iron tools helped farming societies clear land and expand, notably in the Bantu migrations, although archaeologists debate how closely metalworking and migration were linked.","summary":{"firstUse":"~3200 BCE: meteoritic iron","firstManufacture":"~800 BCE: iron smelting","notable":"Independently developed iron smelting"}},{"id":"south-asia","name":"South Asia","short":"South Asia","color":"#7F77DD","intro":"South Asian metallurgy runs from early copper working at Mehrgarh through Indus Valley bronze to some of the ancient world's most prized steel. Iron smelting is attested in the Ganges plains and the Deccan by roughly 1300 BCE, and crucible steel known as wootz was made in southern India by about 300 BCE. Later, Zawar in Rajasthan became the first known site of large-scale zinc distillation.","techniques":[{"title":"Wootz steel.","text":"Iron and carbon-rich material were sealed in crucibles and melted. The ingots were exported to the Middle East and were a source of the patterned blades later called Damascus steel."},{"title":"Indus casting.","text":"The Dancing Girl of Mohenjo-daro was cast by the lost-wax method."},{"title":"Delhi Iron Pillar.","text":"A forge-welded column of over six tonnes, known for resisting corrosion."},{"title":"Zinc distillation.","text":"Retorts condensed zinc vapor, a feat difficult because zinc boils below the temperature it is reduced at."}],"whyItMattered":"Zinc distillation gave South Asia a long lead in producing pure zinc. Europe learned to make it commercially only in the eighteenth century.","summary":{"firstUse":"Not separately dated here","firstManufacture":"~1300 BCE: iron","notable":"Wootz steel, zinc distillation"}},{"id":"east-asia","name":"East Asia","short":"East Asia","color":"#1D9E75","intro":"East Asian foundries took a distinctive path. Early copper and bronze working appears in Gansu around 3000 BCE, and by the Shang dynasty craftsmen were piece-mold casting huge ritual vessels. China then did something no other early culture did: it cast iron routinely from about the fifth century BCE, using furnaces hot enough to melt it. Korea and Japan received bronze and iron within a few centuries of each other.","techniques":[{"title":"Piece-mold casting.","text":"Clay molds built from sections allowed large, intricately decorated bronzes. Lost-wax casting also appears by the fifth century BCE."},{"title":"Cast iron.","text":"Cast iron was decarburized to make wrought iron and steel, and combined with wrought iron in co-fusion steelmaking."},{"title":"State control.","text":"The Han government ran iron and salt monopolies from 119 BCE."},{"title":"Tatara.","text":"Japan's clay furnaces turned iron sand into tamahagane steel for swords."}],"whyItMattered":"Early cast iron let Chinese states mass-produce plowshares and weapons, supporting large farming populations and armies.","summary":{"firstUse":"Not separately dated here","firstManufacture":"~1700 BCE: bronze casting","notable":"Cast iron by ~500 BCE"}},{"id":"americas","name":"The Americas","short":"Americas","color":"#D4537E","intro":"Metalworking in the Americas developed independently. In the Great Lakes, people hammered native copper for thousands of years without smelting it. In the Andes, gold working appears by about 2000 BCE, and Andean smiths went on to master alloys, gilding and bronze. Mesoamerican metalworking arrived later, around 600 CE, by contact with the Andes. Iron smelting was unknown before European contact.","techniques":[{"title":"Cold hammering and annealing.","text":"The Old Copper Complex shaped native copper without smelting."},{"title":"Depletion gilding.","text":"Moche smiths removed copper from the surface of gold-copper alloys to leave a gold-rich skin."},{"title":"Tumbaga.","text":"Gold-copper alloys were cast by lost-wax in Colombia, Panama and beyond."},{"title":"Platinum sintering.","text":"La Tolita smiths fused platinum grains with gold, centuries before Europeans worked platinum."}],"whyItMattered":"Without iron, the Americas still produced some of the most sophisticated gold and silver work in the world. After 1492 its silver, especially from Potosí, flowed into global trade.","summary":{"firstUse":"~4000 BCE: native copper","firstManufacture":"~600 CE: copper and silver, West Mexico","notable":"Andean gold from ~2000 BCE, later bronze"}}],"glossary":[{"id":"alloy","term":"Alloy","definition":"A metal made by combining two or more elements, usually metals. Bronze and brass are both copper alloys.","autolink":false,"see":["bronze","brass","steel"]},{"id":"annealing","term":"Annealing","definition":"Heating a metal and letting it cool to soften it and relieve the brittleness that builds up from hammering. Cold-hammered copper has to be annealed repeatedly to be shaped without cracking.","see":["cold-hammering"]},{"id":"arsenical-bronze","term":"Arsenical bronze","definition":"Copper alloyed with a few percent arsenic, often because the ore itself carried arsenic. It is harder than pure copper. In many regions it came before tin bronze.","aliases":["arsenical copper"],"see":["tin-bronze","bronze"]},{"id":"bce-ce","term":"BCE and CE","definition":"Before Common Era and Common Era, the secular equivalents of BC and AD. There is no year 0, so 1 BCE is followed by 1 CE. In this site's data files, BCE years are negative numbers.","autolink":false},{"id":"blast-furnace","term":"Blast furnace","definition":"A tall furnace in which air is forced through the fuel, giving temperatures high enough to melt iron. Its product is cast iron, which must be refined further for most uses.","aliases":["blast furnaces","blast-furnace"],"see":["cast-iron","bloomery","coke"]},{"id":"bloomery","term":"Bloomery","definition":"A small furnace that reduces iron ore to a spongy mass called a bloom without melting the iron. The bloom, still full of slag, is hammered to squeeze out impurities and produce wrought iron.","aliases":["bloomeries","bloom"],"see":["slag","wrought-iron","blast-furnace"]},{"id":"bog-iron","term":"Bog iron","definition":"Iron ore that forms in wet ground such as bogs and marshes, where iron-bearing water deposits it as lumps. It was an easily reached local resource in northern Europe.","aliases":["bog-iron"],"see":["bloomery"]},{"id":"bracteate","term":"Bracteate","definition":"A thin, round gold pendant stamped on one side, made in Scandinavia in the fifth and sixth centuries CE. Many imitate Roman medallions.","aliases":["bracteates"]},{"id":"brass","term":"Brass","definition":"An alloy of copper and zinc, golden in color. Early brass was made by cementation.","autolink":false,"see":["cementation","zinc-distillation","alloy"]},{"id":"bronze","term":"Bronze","definition":"An alloy of copper, usually with tin, that is harder than copper and easier to cast.","autolink":false,"see":["arsenical-bronze","tin-bronze","alloy"]},{"id":"cast-iron","term":"Cast iron","definition":"Iron with a high carbon content, over about 2 percent. It melts at a lower temperature than other iron, so it can be poured into molds, but it is brittle.","aliases":["pig iron"],"see":["blast-furnace","wrought-iron","steel"]},{"id":"cementation","term":"Cementation","definition":"A way of making brass by heating copper with zinc ore and charcoal. Zinc vapor is absorbed by the solid copper, so zinc never has to be smelted separately.","see":["brass"]},{"id":"chalcolithic","term":"Chalcolithic","definition":"The Copper Age: a period when copper was used alongside stone tools, before bronze became common. Also called the Eneolithic.","aliases":["Copper Age"]},{"id":"clinker-built","term":"Clinker-built","definition":"A way of building boats in which the lower edge of each plank overlaps the one below. Viking ships were clinker-built and fastened with iron rivets.","aliases":["clinker"]},{"id":"coke","term":"Coke","definition":"A fuel made by baking coal to drive off impurities. It is strong enough to bear the weight of a furnace load, which made smelting iron with coal practical.","see":["blast-furnace"]},{"id":"cold-hammering","term":"Cold hammering","definition":"Shaping metal by hammering it without heating it. Native copper and gold can be worked this way, though copper must be annealed from time to time.","aliases":["cold-hammered","hammered cold"],"see":["native-metal","annealing"]},{"id":"crucible-steel","term":"Crucible steel","definition":"Steel made by melting iron together with carbon-bearing material in a sealed clay pot called a crucible. Melting gives a more even steel than forging alone does. Wootz is the best-known example.","see":["wootz","steel"]},{"id":"cupellation","term":"Cupellation","definition":"A process for separating silver from lead. Lead ore is smelted, and the lead is then heated in air. It oxidizes and soaks into a porous hearth called a cupel, leaving silver behind.","see":["smelting"]},{"id":"depletion-gilding","term":"Depletion gilding","definition":"Treating a gold and copper alloy so that the copper at the surface is removed, leaving a gold-rich skin over a cheaper core.","see":["tumbaga"]},{"id":"dirham","term":"Dirham","definition":"A silver coin of the Islamic world. Large numbers reached Scandinavia in the Viking Age through trade along the rivers of Russia.","aliases":["dirhams"],"see":["hacksilver"]},{"id":"electrolysis","term":"Electrolysis","definition":"Using an electric current to split a compound. Aluminium is made by electrolysis of aluminium oxide dissolved in molten cryolite, the Hall-Héroult process."},{"id":"electrum","term":"Electrum","definition":"A natural alloy of gold and silver, pale yellow in color."},{"id":"hacksilver","term":"Hacksilver","definition":"Pieces of silver cut from coins, jewelry or ingots and used as money by weight, common in the Viking Age.","see":["dirham"]},{"id":"late-bronze-age-collapse","term":"Late Bronze Age collapse","definition":"The decline or destruction of many societies in the eastern Mediterranean and Near East around 1200 BCE. Causes are debated and include drought, invasions, earthquakes and disrupted trade.","aliases":["Late Bronze Age"],"see":["bronze"]},{"id":"lost-wax-casting","term":"Lost-wax casting","definition":"A casting method in which a wax model is covered in clay. The wax is melted out and metal is poured into the empty space. It allows complex shapes, but each mold is used only once.","aliases":["lost-wax","lost wax"],"see":["piece-mold-casting"]},{"id":"lur","term":"Lur","definition":"A long, curved bronze horn from Bronze Age Scandinavia, usually found in pairs in bogs.","aliases":["lurs"]},{"id":"meteoritic-iron","term":"Meteoritic iron","definition":"Iron-nickel metal from meteorites. It can be hammered without smelting and was used for rare objects before iron smelting began. Its nickel content distinguishes it from smelted iron.","aliases":["meteoritic"],"see":["native-metal"]},{"id":"native-metal","term":"Native metal","definition":"Metal found in nature in metallic form rather than locked in ore. Copper, gold and silver occur this way, and so does iron in meteorites.","aliases":["native copper"],"see":["cold-hammering","meteoritic-iron","ore"]},{"id":"ore","term":"Ore","definition":"Rock containing enough metal compounds to be worth extracting.","autolink":false,"see":["smelting"]},{"id":"pattern-welding","term":"Pattern welding","definition":"Forging twisted rods of iron and steel with different carbon content together into one blade. Polishing and etching reveal a wavy pattern. It was used on many Viking Age swords.","aliases":["pattern-weld","pattern-welded","pattern weld"],"see":["ulfberht","steel"]},{"id":"piece-mold-casting","term":"Piece-mold casting","definition":"Casting in a mold built from several clay sections assembled around a core. It was the main way of making large Chinese bronzes in the Shang and Zhou periods.","aliases":["piece-mold"],"see":["lost-wax-casting"]},{"id":"sintering","term":"Sintering","definition":"Fusing grains of metal by heating them to a temperature below their melting point. Smiths at La Tolita used it for platinum, which melts at a temperature beyond the reach of ancient furnaces.","aliases":["sinter"]},{"id":"slag","term":"Slag","definition":"The waste left after smelting, a glassy mixture of the rock and flux from the ore. Slag heaps are among the best evidence archaeologists have of ancient smelting.","see":["smelting"]},{"id":"smelting","term":"Smelting","definition":"Extracting metal from ore by heating it with a fuel such as charcoal, which strips away oxygen. It differs from melting, which only liquefies metal that already exists.","aliases":["smelted","smelters"],"see":["ore","slag","bloomery"]},{"id":"steel","term":"Steel","definition":"Iron with a controlled amount of carbon, roughly 0.2 to 2 percent. It can be hardened by heating and quenching and is stronger than wrought iron.","autolink":false,"see":["crucible-steel","wrought-iron","cast-iron"]},{"id":"tamahagane","term":"Tamahagane","definition":"Steel made in a Japanese tatara furnace, prized for swords.","see":["tatara"]},{"id":"tatara","term":"Tatara","definition":"A Japanese clay furnace in which iron sand and charcoal are smelted for days to produce tamahagane steel.","aliases":["tatara furnaces"],"see":["tamahagane"]},{"id":"tin-bronze","term":"Tin bronze","definition":"Bronze made with tin, usually 5 to 15 percent. It is stronger and easier to cast than arsenical bronze. Tin is scarce, so it moved by trade over long distances.","aliases":["tin bronzes"],"see":["arsenical-bronze","bronze"]},{"id":"tumbaga","term":"Tumbaga","definition":"An alloy of gold and copper, sometimes with silver, used across Colombia, Panama and the wider Americas.","see":["depletion-gilding"]},{"id":"tuyere","term":"Tuyère","definition":"A nozzle or clay pipe through which air from bellows is blown into a furnace.","aliases":["tuyères","tuyeres","tuyere"],"see":["bloomery"]},{"id":"ulfberht","term":"Ulfberht","definition":"A group of medieval swords inscribed +VLFBERH+T, made from about the ninth to the eleventh century. About 170 survive. Many were made in Frankish lands, and some contain unusually high-carbon steel.","aliases":["Ulfberht swords"],"see":["pattern-welding"]},{"id":"wootz","term":"Wootz","definition":"Crucible steel made in India, produced as small ingots called cakes. It was exported widely and is a likely source of the patterned blades known in Europe as Damascus steel.","aliases":["wootz steel"],"see":["crucible-steel"]},{"id":"wrought-iron","term":"Wrought iron","definition":"Iron with very little carbon, soft and workable. It is made by hammering a bloom. It cannot be cast but can be forge-welded.","aliases":["wrought"],"see":["bloomery","steel"]},{"id":"zinc-distillation","term":"Zinc distillation","definition":"Producing metallic zinc by heating zinc ore with carbon in a sealed vessel. Zinc boils at a lower temperature than the one at which the ore is reduced, so the zinc must be condensed from vapor before it escapes.","aliases":["zinc distilled","distilled zinc"],"see":["brass","smelting"]}],"site":{"title":"Metals Across Cultures","lede":"When peoples first used metals, and when they learned to manufacture them. Metalworking began with shaping found metal, such as native copper, by hammering. The larger leap was manufacture: smelting ores, alloying, casting and refining.","types":{"u":{"label":"First use","blurb":"hollow circle: found or native metal shaped by hammering"},"m":{"label":"Manufacture","blurb":"solid circle: smelting, alloying, casting, refining"},"e":{"label":"Milestone","blurb":"diamond: a trade route, policy or landmark event"}},"summaryHeadings":["Region","First use","First manufacture","Notable developments"],"footer":"Dates are approximate and some are debated. Quotations are from public-domain translations and link to their sources. Content lives in data/*.json; see the README to edit it.","standaloneFile":"metals-timeline.html","requireNoteSources":false}};</script>
+<script>
+(function () {
+  "use strict";
+
+  var TYPES = {};
+  var site = { title: "", lede: "", summaryHeadings: [], footer: "" };
+
+  var main = document.getElementById("main");
+  var nav = document.getElementById("nav");
+  var entries = [];
+  var regions = [];
+  var byId = {};
+  var glossary = [];
+  var gById = {};
+  var termRe = null;
+  var termMap = {};
+  var state = { region: "all", types: { u: true, m: true, e: true }, showAll: false, debatedOnly: false, quotedOnly: false, q: "" };
+
+  function el(tag, attrs, children) {
+    var n = document.createElement(tag);
+    if (attrs) Object.keys(attrs).forEach(function (k) {
+      if (k === "class") n.className = attrs[k];
+      else if (k === "text") n.textContent = attrs[k];
+      else if (k === "style") n.setAttribute("style", attrs[k]);
+      else n.setAttribute(k, attrs[k]);
+    });
+    (children || []).forEach(function (c) { if (c) n.appendChild(typeof c === "string" ? document.createTextNode(c) : c); });
+    return n;
+  }
+
+  function yearLabel(y) { return y < 0 ? Math.abs(y) + " BCE" : y + " CE"; }
+
+  function esc(t) { return t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"); }
+
+  function buildTerms() {
+    var pats = [];
+    glossary.forEach(function (g) {
+      if (g.autolink === false) return;
+      [g.term].concat(g.aliases || []).forEach(function (p) { termMap[p.toLowerCase()] = g.id; pats.push(p); });
+    });
+    pats.sort(function (a, b) { return b.length - a.length; });
+    if (pats.length) termRe = new RegExp("(^|[^\\p{L}\\p{N}-])(" + pats.map(esc).join("|") + ")(?![\\p{L}\\p{N}-])", "giu");
+  }
+
+  function short(t) { return t.length > 170 ? t.slice(0, 167).replace(/\s+\S*$/, "") + "…" : t; }
+
+  function linkify(text, excludeId) {
+    var frag = document.createDocumentFragment();
+    if (!termRe) { frag.appendChild(document.createTextNode(text)); return frag; }
+    var used = {}, last = 0, m;
+    termRe.lastIndex = 0;
+    while ((m = termRe.exec(text)) !== null) {
+      var id = termMap[m[2].toLowerCase()];
+      if (!id || id === excludeId || used[id]) continue;
+      used[id] = true;
+      var start = m.index + m[1].length;
+      if (start > last) frag.appendChild(document.createTextNode(text.slice(last, start)));
+      frag.appendChild(el("a", { class: "term", href: "#/glossary/" + id, title: gById[id].term + ": " + short(gById[id].definition), text: m[2] }));
+      last = start + m[2].length;
+    }
+    if (last < text.length) frag.appendChild(document.createTextNode(text.slice(last)));
+    return frag;
+  }
+
+  function rich(tag, attrs, text, excludeId) {
+    var n = el(tag, attrs);
+    n.appendChild(linkify(text, excludeId));
+    return n;
+  }
+
+  function swatch(color) { return el("span", { class: "sw", style: "background:" + color, "aria-hidden": "true" }); }
+
+  function quoteBlock(q) {
+    var bq = el("blockquote", { class: "quote" });
+    if (q.context) bq.appendChild(el("div", { class: "qctx", text: q.context }));
+    bq.appendChild(el("p", { text: "\u201c" + q.text + "\u201d" }));
+    bq.appendChild(el("footer", null, ["\u2014 " + q.attribution + " ", el("a", { href: q.url, rel: "noopener noreferrer", target: "_blank", text: "Read the text" })]));
+    return bq;
+  }
+
+  function entryRow(e, showRegion) {
+    var r = byId[e.region];
+    var titleKids = [e.topic, el("span", { class: "tag " + e.type, text: TYPES[e.type].label })];
+    if (e.debated) titleKids.push(el("span", { class: "badge", title: "Scholars disagree about this date or interpretation", text: "Debated" }));
+    var kids = [el("div", { class: "title" }, titleKids), rich("p", { class: "desc" }, e.description)];
+    (e.quotes || []).forEach(function (q) { kids.push(quoteBlock(q)); });
+    if (e.note) {
+      var d = el("details", { class: "note" }, [el("summary", { text: "Note and sources" })]);
+      d.appendChild(rich("p", null, e.note));
+      if (e.sources && e.sources.length) d.appendChild(sourceLinks(e.sources));
+      kids.push(d);
+    } else if (e.sources && e.sources.length) {
+      kids.push(sourceLinks(e.sources));
+    }
+    if (showRegion) kids.push(el("div", { class: "meta", text: r.short }));
+    return el("div", { class: "row", style: "--c:" + r.color }, [
+      el("div", { class: "date", text: yearLabel(e.year) }),
+      el("div", { class: "rail" }, [el("span", { class: "dot " + e.type })]),
+      el("div", { class: "body" }, kids)
+    ]);
+  }
+
+  function timeline(list, showRegion) {
+    var wrap = el("div", { class: "timeline" });
+    if (!list.length) wrap.appendChild(el("p", { class: "empty", text: "No entries match these filters." }));
+    list.forEach(function (e) { wrap.appendChild(entryRow(e, showRegion)); });
+    return wrap;
+  }
+
+  function legend() {
+    var items = Object.keys(TYPES).map(function (k) { return el("span", { text: TYPES[k].label + " (" + TYPES[k].blurb.split(":")[0] + ")" }); });
+    return el("p", { class: "legend" }, items);
+  }
+
+  function buildNav(activeId) {
+    nav.textContent = "";
+    regions.forEach(function (r) {
+      var a = el("a", { href: "#/region/" + r.id }, [swatch(r.color), r.short]);
+      if (r.id === activeId) a.setAttribute("aria-current", "page");
+      nav.appendChild(a);
+    });
+    var g = el("a", { href: "#/glossary", text: "Glossary" });
+    if (activeId === "glossary") g.setAttribute("aria-current", "page");
+    nav.appendChild(g);
+    if (!window.__EMBEDDED_DATA__ && site.standaloneFile) {
+      nav.appendChild(el("a", { class: "dl", href: "downloads/" + site.standaloneFile, download: site.standaloneFile, title: "Download this site as a single HTML file that works offline", text: "Download HTML" }));
+    }
+  }
+
+  function applySite() {
+    document.querySelector(".brand").textContent = site.title;
+    var f = document.querySelector(".site-footer p");
+    if (f) f.textContent = site.footer;
+  }
+
+  function sourceLinks(list) {
+    var box = el("div", { class: "sources" }, [el("span", { text: "Sources: " })]);
+    list.forEach(function (x, i) {
+      if (i) box.appendChild(document.createTextNode(" · "));
+      box.appendChild(el("a", { href: x.url, rel: "noopener noreferrer", target: "_blank", text: x.title }));
+    });
+    return box;
+  }
+
+  function homeView() {
+    document.title = site.title;
+    buildNav(null);
+    var list = el("div", { id: "list" });
+
+    function refresh() {
+      var q = state.q.trim().toLowerCase();
+      var out = entries.filter(function (e) {
+        if (!state.showAll && !state.debatedOnly && !state.quotedOnly && !e.featured) return false;
+        if (state.region !== "all" && e.region !== state.region) return false;
+        if (!state.types[e.type]) return false;
+        if (state.debatedOnly && !e.debated) return false;
+        if (state.quotedOnly && !(e.quotes && e.quotes.length)) return false;
+        if (q && (e.topic + " " + e.description + " " + (e.note || "") + " " + (e.quotes || []).map(function (q) { return q.text + " " + q.attribution; }).join(" ") + " " + byId[e.region].short).toLowerCase().indexOf(q) === -1) return false;
+        return true;
+      });
+      list.textContent = "";
+      list.appendChild(timeline(out, true));
+      chipBox.querySelectorAll("button").forEach(function (b) { b.setAttribute("aria-pressed", String(b.dataset.id === state.region)); });
+    }
+
+    var chipBox = el("div", { class: "chips", role: "group", "aria-label": "Filter by region" });
+    [{ id: "all", short: "All regions", color: null }].concat(regions).forEach(function (r) {
+      var b = el("button", { class: "chip", type: "button", "data-id": r.id }, [r.color ? swatch(r.color) : null, r.short]);
+      b.addEventListener("click", function () { state.region = r.id; refresh(); });
+      chipBox.appendChild(b);
+    });
+
+    var rowCtl = el("div", { class: "row-controls" });
+    Object.keys(TYPES).forEach(function (k) {
+      var cb = el("input", { type: "checkbox", id: "t-" + k });
+      cb.checked = state.types[k];
+      cb.addEventListener("change", function () { state.types[k] = cb.checked; refresh(); });
+      rowCtl.appendChild(el("label", { for: "t-" + k }, [cb, TYPES[k].label]));
+    });
+    var all = el("input", { type: "checkbox", id: "showall" });
+    all.checked = state.showAll;
+    all.addEventListener("change", function () { state.showAll = all.checked; refresh(); });
+    rowCtl.appendChild(el("label", { for: "showall" }, [all, "Include regional detail entries"]));
+    var deb = el("input", { type: "checkbox", id: "debated" });
+    deb.checked = state.debatedOnly;
+    deb.addEventListener("change", function () { state.debatedOnly = deb.checked; refresh(); });
+    rowCtl.appendChild(el("label", { for: "debated" }, [deb, "Debated dates only"]));
+    var qo = el("input", { type: "checkbox", id: "quoted" });
+    qo.checked = state.quotedOnly;
+    qo.addEventListener("change", function () { state.quotedOnly = qo.checked; refresh(); });
+    rowCtl.appendChild(el("label", { for: "quoted" }, [qo, "Quotations only"]));
+    var search = el("input", { type: "search", id: "q", placeholder: "Search topics, places, objects", "aria-label": "Search entries" });
+    search.value = state.q;
+    search.addEventListener("input", function () { state.q = search.value; refresh(); });
+
+    var controls = el("div", { class: "controls" }, [chipBox, rowCtl, search]);
+
+    var tbody = el("tbody");
+    regions.forEach(function (r) {
+      tbody.appendChild(el("tr", null, [
+        el("td", null, [swatch(r.color), " ", el("a", { href: "#/region/" + r.id, text: r.short })]),
+        rich("td", null, r.summary.firstUse),
+        rich("td", null, r.summary.firstManufacture),
+        rich("td", null, r.summary.notable)
+      ]));
+    });
+    var table = el("table", null, [
+      el("thead", null, [el("tr", null, site.summaryHeadings.map(function (t) { return el("th", { scope: "col", text: t }); }))]),
+      tbody
+    ]);
+
+    main.textContent = "";
+    main.appendChild(el("h1", { text: site.title }));
+    main.appendChild(rich("p", { class: "lede" }, site.lede));
+    main.appendChild(controls);
+    main.appendChild(legend());
+    main.appendChild(list);
+    main.appendChild(el("h2", { text: "Regional summary" }));
+    main.appendChild(el("div", { class: "table-wrap" }, [table]));
+    refresh();
+  }
+
+  function regionView(id) {
+    var r = byId[id];
+    if (!r) return notFound();
+    document.title = r.name + " · " + site.title;
+    buildNav(id);
+    var idx = regions.indexOf(r);
+    var prev = regions[(idx + regions.length - 1) % regions.length];
+    var next = regions[(idx + 1) % regions.length];
+    var list = entries.filter(function (e) { return e.region === id; });
+
+    var tech = el("ul", { class: "tech" });
+    r.techniques.forEach(function (t) { var li = el("li", null, [el("strong", { text: t.title + " " })]);
+      li.appendChild(linkify(t.text));
+      tech.appendChild(li); });
+
+    main.textContent = "";
+    main.appendChild(el("div", { class: "band", style: "--c:" + r.color }, [
+      el("a", { href: "#/", text: "← All regions" }),
+      el("h1", { text: r.name })
+    ]));
+    main.appendChild(rich("p", null, r.intro));
+    main.appendChild(el("h2", { text: "Timeline" }));
+    main.appendChild(legend());
+    main.appendChild(timeline(list, false));
+    main.appendChild(el("h2", { text: "Techniques and objects" }));
+    main.appendChild(tech);
+    main.appendChild(el("h2", { text: "Why it mattered" }));
+    main.appendChild(rich("p", null, r.whyItMattered));
+    main.appendChild(el("div", { class: "pager" }, [
+      el("a", { href: "#/region/" + prev.id, text: "← " + prev.short }),
+      el("a", { href: "#/region/" + next.id, text: next.short + " →" })
+    ]));
+  }
+
+  function glossaryView(focusId) {
+    document.title = "Glossary · " + site.title;
+    buildNav("glossary");
+    var sorted = glossary.slice().sort(function (a, b) { return a.term.localeCompare(b.term, "en", { sensitivity: "base" }); });
+    var list = el("dl", { class: "glossary" });
+    var search = el("input", { type: "search", id: "gq", placeholder: "Search terms", "aria-label": "Search glossary" });
+    var items = [];
+    sorted.forEach(function (g) {
+      var dt = el("dt", { id: "term-" + g.id, text: g.term });
+      var dd = el("dd");
+      dd.appendChild(linkify(g.definition, g.id));
+      if (g.sources && g.sources.length) dd.appendChild(sourceLinks(g.sources));
+      if (g.aliases && g.aliases.length) dd.appendChild(el("div", { class: "meta", text: "Also: " + g.aliases.join(", ") }));
+      if (g.see && g.see.length) {
+        var see = el("div", { class: "meta" }, ["See also: "]);
+        g.see.forEach(function (id, i) {
+          if (i) see.appendChild(document.createTextNode(", "));
+          see.appendChild(el("a", { href: "#/glossary/" + id, text: gById[id].term }));
+        });
+        dd.appendChild(see);
+      }
+      list.appendChild(dt); list.appendChild(dd);
+      items.push({ g: g, dt: dt, dd: dd });
+    });
+    search.addEventListener("input", function () {
+      var q = search.value.trim().toLowerCase();
+      items.forEach(function (it) {
+        var hit = !q || (it.g.term + " " + it.g.definition + " " + (it.g.aliases || []).join(" ")).toLowerCase().indexOf(q) !== -1;
+        it.dt.hidden = !hit; it.dd.hidden = !hit;
+      });
+    });
+    main.textContent = "";
+    main.appendChild(el("h1", { text: "Glossary" }));
+    main.appendChild(el("p", { class: "lede", text: "Technical terms used on this site. Dotted underlines in the text link here." }));
+    main.appendChild(el("div", { class: "controls" }, [search]));
+    main.appendChild(list);
+    if (focusId && gById[focusId]) {
+      var t = document.getElementById("term-" + focusId);
+      t.classList.add("focus");
+      t.scrollIntoView({ block: "center" });
+      return true;
+    }
+    return false;
+  }
+
+  function notFound() {
+    buildNav(null);
+    main.textContent = "";
+    main.appendChild(el("h1", { text: "Page not found" }));
+    main.appendChild(el("p", null, [el("a", { href: "#/", text: "Back to the timeline" })]));
+  }
+
+  function route() {
+    var h = location.hash.replace(/^#\/?/, "");
+    var m = h.match(/^region\/([a-z0-9-]+)$/);
+    var g = h.match(/^glossary(?:\/([a-z0-9-]+))?$/);
+    var focused = false;
+    if (m) regionView(m[1]);
+    else if (g) focused = glossaryView(g[1]);
+    else homeView();
+    if (!focused) window.scrollTo(0, 0);
+  }
+
+  function fail(err) {
+    main.textContent = "";
+    main.appendChild(el("p", { class: "error", role: "alert", text: "Could not load data: " + err.message + ". If you opened index.html directly from disk, serve the folder instead (see README)." }));
+  }
+
+  var loader = window.__EMBEDDED_DATA__
+    ? Promise.resolve([window.__EMBEDDED_DATA__.entries, window.__EMBEDDED_DATA__.regions, window.__EMBEDDED_DATA__.glossary, window.__EMBEDDED_DATA__.site])
+    : Promise.all([fetch("data/entries.json"), fetch("data/regions.json"), fetch("data/glossary.json"), fetch("data/site.json")])
+      .then(function (rs) {
+        rs.forEach(function (r) { if (!r.ok) throw new Error(r.url + " returned " + r.status); });
+        return Promise.all(rs.map(function (r) { return r.json(); }));
+      });
+
+  loader
+    .then(function (d) {
+      entries = d[0].map(function (e, i) { e._i = i; return e; })
+        .sort(function (a, b) { return a.year - b.year || a._i - b._i; });
+      regions = d[1];
+      regions.forEach(function (r) { byId[r.id] = r; });
+      site = d[3];
+      TYPES = site.types;
+      applySite();
+      glossary = d[2];
+      glossary.forEach(function (g) { gById[g.id] = g; });
+      buildTerms();
+      window.addEventListener("hashchange", route);
+      route();
+    })
+    .catch(fail);
+})();
+
+</script>
+</body>
+</html>

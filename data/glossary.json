@@ -1,0 +1,449 @@
+[
+  {
+    "id": "alloy",
+    "term": "Alloy",
+    "definition": "A metal made by combining two or more elements, usually metals. Bronze and brass are both copper alloys.",
+    "autolink": false,
+    "see": [
+      "bronze",
+      "brass",
+      "steel"
+    ]
+  },
+  {
+    "id": "annealing",
+    "term": "Annealing",
+    "definition": "Heating a metal and letting it cool to soften it and relieve the brittleness that builds up from hammering. Cold-hammered copper has to be annealed repeatedly to be shaped without cracking.",
+    "see": [
+      "cold-hammering"
+    ]
+  },
+  {
+    "id": "arsenical-bronze",
+    "term": "Arsenical bronze",
+    "definition": "Copper alloyed with a few percent arsenic, often because the ore itself carried arsenic. It is harder than pure copper. In many regions it came before tin bronze.",
+    "aliases": [
+      "arsenical copper"
+    ],
+    "see": [
+      "tin-bronze",
+      "bronze"
+    ]
+  },
+  {
+    "id": "bce-ce",
+    "term": "BCE and CE",
+    "definition": "Before Common Era and Common Era, the secular equivalents of BC and AD. There is no year 0, so 1 BCE is followed by 1 CE. In this site's data files, BCE years are negative numbers.",
+    "autolink": false
+  },
+  {
+    "id": "blast-furnace",
+    "term": "Blast furnace",
+    "definition": "A tall furnace in which air is forced through the fuel, giving temperatures high enough to melt iron. Its product is cast iron, which must be refined further for most uses.",
+    "aliases": [
+      "blast furnaces",
+      "blast-furnace"
+    ],
+    "see": [
+      "cast-iron",
+      "bloomery",
+      "coke"
+    ]
+  },
+  {
+    "id": "bloomery",
+    "term": "Bloomery",
+    "definition": "A small furnace that reduces iron ore to a spongy mass called a bloom without melting the iron. The bloom, still full of slag, is hammered to squeeze out impurities and produce wrought iron.",
+    "aliases": [
+      "bloomeries",
+      "bloom"
+    ],
+    "see": [
+      "slag",
+      "wrought-iron",
+      "blast-furnace"
+    ]
+  },
+  {
+    "id": "bog-iron",
+    "term": "Bog iron",
+    "definition": "Iron ore that forms in wet ground such as bogs and marshes, where iron-bearing water deposits it as lumps. It was an easily reached local resource in northern Europe.",
+    "aliases": [
+      "bog-iron"
+    ],
+    "see": [
+      "bloomery"
+    ]
+  },
+  {
+    "id": "bracteate",
+    "term": "Bracteate",
+    "definition": "A thin, round gold pendant stamped on one side, made in Scandinavia in the fifth and sixth centuries CE. Many imitate Roman medallions.",
+    "aliases": [
+      "bracteates"
+    ]
+  },
+  {
+    "id": "brass",
+    "term": "Brass",
+    "definition": "An alloy of copper and zinc, golden in color. Early brass was made by cementation.",
+    "autolink": false,
+    "see": [
+      "cementation",
+      "zinc-distillation",
+      "alloy"
+    ]
+  },
+  {
+    "id": "bronze",
+    "term": "Bronze",
+    "definition": "An alloy of copper, usually with tin, that is harder than copper and easier to cast.",
+    "autolink": false,
+    "see": [
+      "arsenical-bronze",
+      "tin-bronze",
+      "alloy"
+    ]
+  },
+  {
+    "id": "cast-iron",
+    "term": "Cast iron",
+    "definition": "Iron with a high carbon content, over about 2 percent. It melts at a lower temperature than other iron, so it can be poured into molds, but it is brittle.",
+    "aliases": [
+      "pig iron"
+    ],
+    "see": [
+      "blast-furnace",
+      "wrought-iron",
+      "steel"
+    ]
+  },
+  {
+    "id": "cementation",
+    "term": "Cementation",
+    "definition": "A way of making brass by heating copper with zinc ore and charcoal. Zinc vapor is absorbed by the solid copper, so zinc never has to be smelted separately.",
+    "see": [
+      "brass"
+    ]
+  },
+  {
+    "id": "chalcolithic",
+    "term": "Chalcolithic",
+    "definition": "The Copper Age: a period when copper was used alongside stone tools, before bronze became common. Also called the Eneolithic.",
+    "aliases": [
+      "Copper Age"
+    ]
+  },
+  {
+    "id": "clinker-built",
+    "term": "Clinker-built",
+    "definition": "A way of building boats in which the lower edge of each plank overlaps the one below. Viking ships were clinker-built and fastened with iron rivets.",
+    "aliases": [
+      "clinker"
+    ]
+  },
+  {
+    "id": "coke",
+    "term": "Coke",
+    "definition": "A fuel made by baking coal to drive off impurities. It is strong enough to bear the weight of a furnace load, which made smelting iron with coal practical.",
+    "see": [
+      "blast-furnace"
+    ]
+  },
+  {
+    "id": "cold-hammering",
+    "term": "Cold hammering",
+    "definition": "Shaping metal by hammering it without heating it. Native copper and gold can be worked this way, though copper must be annealed from time to time.",
+    "aliases": [
+      "cold-hammered",
+      "hammered cold"
+    ],
+    "see": [
+      "native-metal",
+      "annealing"
+    ]
+  },
+  {
+    "id": "crucible-steel",
+    "term": "Crucible steel",
+    "definition": "Steel made by melting iron together with carbon-bearing material in a sealed clay pot called a crucible. Melting gives a more even steel than forging alone does. Wootz is the best-known example.",
+    "see": [
+      "wootz",
+      "steel"
+    ]
+  },
+  {
+    "id": "cupellation",
+    "term": "Cupellation",
+    "definition": "A process for separating silver from lead. Lead ore is smelted, and the lead is then heated in air. It oxidizes and soaks into a porous hearth called a cupel, leaving silver behind.",
+    "see": [
+      "smelting"
+    ]
+  },
+  {
+    "id": "depletion-gilding",
+    "term": "Depletion gilding",
+    "definition": "Treating a gold and copper alloy so that the copper at the surface is removed, leaving a gold-rich skin over a cheaper core.",
+    "see": [
+      "tumbaga"
+    ]
+  },
+  {
+    "id": "dirham",
+    "term": "Dirham",
+    "definition": "A silver coin of the Islamic world. Large numbers reached Scandinavia in the Viking Age through trade along the rivers of Russia.",
+    "aliases": [
+      "dirhams"
+    ],
+    "see": [
+      "hacksilver"
+    ]
+  },
+  {
+    "id": "electrolysis",
+    "term": "Electrolysis",
+    "definition": "Using an electric current to split a compound. Aluminium is made by electrolysis of aluminium oxide dissolved in molten cryolite, the Hall-Héroult process."
+  },
+  {
+    "id": "electrum",
+    "term": "Electrum",
+    "definition": "A natural alloy of gold and silver, pale yellow in color."
+  },
+  {
+    "id": "hacksilver",
+    "term": "Hacksilver",
+    "definition": "Pieces of silver cut from coins, jewelry or ingots and used as money by weight, common in the Viking Age.",
+    "see": [
+      "dirham"
+    ]
+  },
+  {
+    "id": "late-bronze-age-collapse",
+    "term": "Late Bronze Age collapse",
+    "definition": "The decline or destruction of many societies in the eastern Mediterranean and Near East around 1200 BCE. Causes are debated and include drought, invasions, earthquakes and disrupted trade.",
+    "aliases": [
+      "Late Bronze Age"
+    ],
+    "see": [
+      "bronze"
+    ]
+  },
+  {
+    "id": "lost-wax-casting",
+    "term": "Lost-wax casting",
+    "definition": "A casting method in which a wax model is covered in clay. The wax is melted out and metal is poured into the empty space. It allows complex shapes, but each mold is used only once.",
+    "aliases": [
+      "lost-wax",
+      "lost wax"
+    ],
+    "see": [
+      "piece-mold-casting"
+    ]
+  },
+  {
+    "id": "lur",
+    "term": "Lur",
+    "definition": "A long, curved bronze horn from Bronze Age Scandinavia, usually found in pairs in bogs.",
+    "aliases": [
+      "lurs"
+    ]
+  },
+  {
+    "id": "meteoritic-iron",
+    "term": "Meteoritic iron",
+    "definition": "Iron-nickel metal from meteorites. It can be hammered without smelting and was used for rare objects before iron smelting began. Its nickel content distinguishes it from smelted iron.",
+    "aliases": [
+      "meteoritic"
+    ],
+    "see": [
+      "native-metal"
+    ]
+  },
+  {
+    "id": "native-metal",
+    "term": "Native metal",
+    "definition": "Metal found in nature in metallic form rather than locked in ore. Copper, gold and silver occur this way, and so does iron in meteorites.",
+    "aliases": [
+      "native copper"
+    ],
+    "see": [
+      "cold-hammering",
+      "meteoritic-iron",
+      "ore"
+    ]
+  },
+  {
+    "id": "ore",
+    "term": "Ore",
+    "definition": "Rock containing enough metal compounds to be worth extracting.",
+    "autolink": false,
+    "see": [
+      "smelting"
+    ]
+  },
+  {
+    "id": "pattern-welding",
+    "term": "Pattern welding",
+    "definition": "Forging twisted rods of iron and steel with different carbon content together into one blade. Polishing and etching reveal a wavy pattern. It was used on many Viking Age swords.",
+    "aliases": [
+      "pattern-weld",
+      "pattern-welded",
+      "pattern weld"
+    ],
+    "see": [
+      "ulfberht",
+      "steel"
+    ]
+  },
+  {
+    "id": "piece-mold-casting",
+    "term": "Piece-mold casting",
+    "definition": "Casting in a mold built from several clay sections assembled around a core. It was the main way of making large Chinese bronzes in the Shang and Zhou periods.",
+    "aliases": [
+      "piece-mold"
+    ],
+    "see": [
+      "lost-wax-casting"
+    ]
+  },
+  {
+    "id": "sintering",
+    "term": "Sintering",
+    "definition": "Fusing grains of metal by heating them to a temperature below their melting point. Smiths at La Tolita used it for platinum, which melts at a temperature beyond the reach of ancient furnaces.",
+    "aliases": [
+      "sinter"
+    ]
+  },
+  {
+    "id": "slag",
+    "term": "Slag",
+    "definition": "The waste left after smelting, a glassy mixture of the rock and flux from the ore. Slag heaps are among the best evidence archaeologists have of ancient smelting.",
+    "see": [
+      "smelting"
+    ]
+  },
+  {
+    "id": "smelting",
+    "term": "Smelting",
+    "definition": "Extracting metal from ore by heating it with a fuel such as charcoal, which strips away oxygen. It differs from melting, which only liquefies metal that already exists.",
+    "aliases": [
+      "smelted",
+      "smelters"
+    ],
+    "see": [
+      "ore",
+      "slag",
+      "bloomery"
+    ]
+  },
+  {
+    "id": "steel",
+    "term": "Steel",
+    "definition": "Iron with a controlled amount of carbon, roughly 0.2 to 2 percent. It can be hardened by heating and quenching and is stronger than wrought iron.",
+    "autolink": false,
+    "see": [
+      "crucible-steel",
+      "wrought-iron",
+      "cast-iron"
+    ]
+  },
+  {
+    "id": "tamahagane",
+    "term": "Tamahagane",
+    "definition": "Steel made in a Japanese tatara furnace, prized for swords.",
+    "see": [
+      "tatara"
+    ]
+  },
+  {
+    "id": "tatara",
+    "term": "Tatara",
+    "definition": "A Japanese clay furnace in which iron sand and charcoal are smelted for days to produce tamahagane steel.",
+    "aliases": [
+      "tatara furnaces"
+    ],
+    "see": [
+      "tamahagane"
+    ]
+  },
+  {
+    "id": "tin-bronze",
+    "term": "Tin bronze",
+    "definition": "Bronze made with tin, usually 5 to 15 percent. It is stronger and easier to cast than arsenical bronze. Tin is scarce, so it moved by trade over long distances.",
+    "aliases": [
+      "tin bronzes"
+    ],
+    "see": [
+      "arsenical-bronze",
+      "bronze"
+    ]
+  },
+  {
+    "id": "tumbaga",
+    "term": "Tumbaga",
+    "definition": "An alloy of gold and copper, sometimes with silver, used across Colombia, Panama and the wider Americas.",
+    "see": [
+      "depletion-gilding"
+    ]
+  },
+  {
+    "id": "tuyere",
+    "term": "Tuyère",
+    "definition": "A nozzle or clay pipe through which air from bellows is blown into a furnace.",
+    "aliases": [
+      "tuyères",
+      "tuyeres",
+      "tuyere"
+    ],
+    "see": [
+      "bloomery"
+    ]
+  },
+  {
+    "id": "ulfberht",
+    "term": "Ulfberht",
+    "definition": "A group of medieval swords inscribed +VLFBERH+T, made from about the ninth to the eleventh century. About 170 survive. Many were made in Frankish lands, and some contain unusually high-carbon steel.",
+    "aliases": [
+      "Ulfberht swords"
+    ],
+    "see": [
+      "pattern-welding"
+    ]
+  },
+  {
+    "id": "wootz",
+    "term": "Wootz",
+    "definition": "Crucible steel made in India, produced as small ingots called cakes. It was exported widely and is a likely source of the patterned blades known in Europe as Damascus steel.",
+    "aliases": [
+      "wootz steel"
+    ],
+    "see": [
+      "crucible-steel"
+    ]
+  },
+  {
+    "id": "wrought-iron",
+    "term": "Wrought iron",
+    "definition": "Iron with very little carbon, soft and workable. It is made by hammering a bloom. It cannot be cast but can be forge-welded.",
+    "aliases": [
+      "wrought"
+    ],
+    "see": [
+      "bloomery",
+      "steel"
+    ]
+  },
+  {
+    "id": "zinc-distillation",
+    "term": "Zinc distillation",
+    "definition": "Producing metallic zinc by heating zinc ore with carbon in a sealed vessel. Zinc boils at a lower temperature than the one at which the ore is reduced, so the zinc must be condensed from vapor before it escapes.",
+    "aliases": [
+      "zinc distilled",
+      "distilled zinc"
+    ],
+    "see": [
+      "brass",
+      "smelting"
+    ]
+  }
+]

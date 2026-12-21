@@ -1,0 +1,988 @@
+[
+  {
+    "id": "near-east-copper-9000bce",
+    "year": -9000,
+    "topic": "Copper",
+    "type": "u",
+    "region": "near-east",
+    "featured": true,
+    "description": "Native copper cold-hammered into beads and awls (Çayönü, Anatolia)",
+    "note": "Shaped by hammering; no smelting is involved at this date."
+  },
+  {
+    "id": "near-east-lead-6500bce",
+    "year": -6500,
+    "topic": "Lead",
+    "type": "u",
+    "region": "near-east",
+    "featured": true,
+    "description": "Lead beads at Çatalhöyük, Anatolia",
+    "note": "Whether these beads were made from smelted ore or from rare native lead is uncertain, so the date for lead metallurgy proper is debated.",
+    "debated": true
+  },
+  {
+    "id": "europe-copper-5000bce",
+    "year": -5000,
+    "topic": "Copper",
+    "type": "m",
+    "region": "europe",
+    "featured": true,
+    "description": "Smelting from ore at Belovode, Serbia; Iran around the same time",
+    "note": "Slag and metal from Belovode and nearby sites in Serbia date to about 5000 BCE. Smelting in Iran (Tepe Yahya, Tal-i Iblis) is roughly contemporary, and scholars disagree on whether copper smelting was invented once or several times.",
+    "debated": true
+  },
+  {
+    "id": "europe-gold-4600bce",
+    "year": -4600,
+    "topic": "Gold",
+    "type": "u",
+    "region": "europe",
+    "featured": true,
+    "description": "Worked gold ornaments in the Varna graves, Bulgaria",
+    "note": "The Varna cemetery in Bulgaria held about six kilograms of gold objects, concentrated in a few graves. It is often called the oldest large gold assemblage in the world."
+  },
+  {
+    "id": "south-asia-copper-4500bce",
+    "year": -4500,
+    "topic": "Copper",
+    "type": "m",
+    "region": "south-asia",
+    "featured": false,
+    "description": "Lost-wax copper casting reported at Mehrgarh, Pakistan",
+    "note": "The early date for lost-wax casting rests on very few objects from Mehrgarh and is treated cautiously.",
+    "debated": true
+  },
+  {
+    "id": "americas-copper-4000bce",
+    "year": -4000,
+    "topic": "Copper",
+    "type": "u",
+    "region": "americas",
+    "featured": true,
+    "description": "Old Copper Complex: Great Lakes peoples hammer native copper",
+    "note": "Old Copper Complex peoples of the Upper Great Lakes hammered and annealed native copper for thousands of years. No smelting is known."
+  },
+  {
+    "id": "near-east-copper-4000bce",
+    "year": -4000,
+    "topic": "Copper",
+    "type": "m",
+    "region": "near-east",
+    "featured": false,
+    "description": "Lost-wax cast copper objects in the Nahal Mishmar hoard, Judean Desert",
+    "note": "The hoard held over 400 objects, most of copper, many of them cast. Several contain arsenic or antimony alloyed with the copper."
+  },
+  {
+    "id": "europe-copper-3300bce",
+    "year": -3300,
+    "topic": "Copper",
+    "type": "m",
+    "region": "europe",
+    "featured": false,
+    "description": "Ötzi the Iceman carries a cast copper axe, Alps",
+    "note": "The axe blade is nearly pure copper. Lead isotope analysis points to ore from southern Tuscany."
+  },
+  {
+    "id": "africa-iron-3200bce",
+    "year": -3200,
+    "topic": "Iron",
+    "type": "u",
+    "region": "africa",
+    "featured": true,
+    "description": "Meteoritic iron beads buried at Gerzeh, Egypt",
+    "note": "The beads were hammered from meteoritic iron. Their nickel content matches meteorites rather than smelted iron."
+  },
+  {
+    "id": "near-east-silver-3000bce",
+    "year": -3000,
+    "topic": "Silver",
+    "type": "m",
+    "region": "near-east",
+    "featured": true,
+    "description": "Cupellation of lead ores to extract silver, Anatolia and Syria",
+    "note": "Silver rarely occurs native. This is among the earliest evidence for extracting it from lead-bearing ore."
+  },
+  {
+    "id": "near-east-bronze-3000bce",
+    "year": -3000,
+    "topic": "Bronze",
+    "type": "m",
+    "region": "near-east",
+    "featured": true,
+    "description": "Alloying copper with arsenic, then tin (Mesopotamia, Indus Valley)",
+    "note": "The earliest bronzes were often arsenical rather than tin bronze. Tin bronze becomes common later in the third millennium BCE, and the source of early tin is poorly understood.",
+    "debated": true,
+    "quotes": [
+      {
+        "context": "The Hebrew Bible credits one early figure with founding metalworking.",
+        "text": "Zillah, she also bare Tubalcain, an instructer of every artificer in brass and iron",
+        "attribution": "Genesis 4:22, King James Version",
+        "url": "https://www.blueletterbible.org/verse/kjv/gen/4/22"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Blue Letter Bible, Genesis 4:22 (KJV)",
+        "url": "https://www.blueletterbible.org/verse/kjv/gen/4/22"
+      }
+    ]
+  },
+  {
+    "id": "east-asia-bronze-3000bce",
+    "year": -3000,
+    "topic": "Bronze",
+    "type": "m",
+    "region": "east-asia",
+    "featured": false,
+    "description": "Early copper and bronze tools in Gansu (Majiayao culture)",
+    "note": "Some scholars suggest metallurgical knowledge reached Gansu from Central Asia. Others favor local development. The question is open.",
+    "debated": true
+  },
+  {
+    "id": "africa-copper-2700bce",
+    "year": -2700,
+    "topic": "Copper",
+    "type": "m",
+    "region": "africa",
+    "featured": false,
+    "description": "Old Kingdom Egypt mines copper in Sinai and the Eastern Desert",
+    "note": "Old Kingdom expeditions to Wadi Maghara in Sinai are recorded in rock inscriptions."
+  },
+  {
+    "id": "near-east-gold-2600bce",
+    "year": -2600,
+    "topic": "Gold",
+    "type": "m",
+    "region": "near-east",
+    "featured": false,
+    "description": "Gold, silver and electrum craftwork in the Royal Cemetery of Ur",
+    "note": "The tombs at Ur date to about 2600 to 2500 BCE and include the headdress of the woman known as Queen Puabi."
+  },
+  {
+    "id": "south-asia-bronze-2500bce",
+    "year": -2500,
+    "topic": "Bronze",
+    "type": "m",
+    "region": "south-asia",
+    "featured": false,
+    "description": "Indus craftspeople cast the Mohenjo-daro Dancing Girl by lost-wax",
+    "note": "The figurine is about 10 centimeters tall and was found at Mohenjo-daro in the 1920s."
+  },
+  {
+    "id": "americas-gold-2000bce",
+    "year": -2000,
+    "topic": "Gold",
+    "type": "u",
+    "region": "americas",
+    "featured": true,
+    "description": "Hammered gold at Jiskairumoko near Lake Titicaca; Chavín goldwork follows",
+    "note": "Radiocarbon dates from the associated site place the beads at about 2100 BCE, among the earliest known gold in the Americas."
+  },
+  {
+    "id": "europe-tin-2000bce",
+    "year": -2000,
+    "topic": "Tin",
+    "type": "e",
+    "region": "europe",
+    "featured": false,
+    "description": "Tin from Cornwall and the Erzgebirge feeds bronze alloying across Europe",
+    "note": "When Cornish tin exploitation began is uncertain. Erzgebirge (Ore Mountains) tin was also used.",
+    "debated": true
+  },
+  {
+    "id": "south-asia-copper-2000bce",
+    "year": -2000,
+    "topic": "Copper",
+    "type": "m",
+    "region": "south-asia",
+    "featured": false,
+    "description": "Gangetic Copper Hoards of tools and harpoons across northern India",
+    "note": "The Copper Hoards include flat axes, harpoons and human-shaped figures. How they relate to known cultures is debated.",
+    "debated": true
+  },
+  {
+    "id": "near-east-tin-1900bce",
+    "year": -1900,
+    "topic": "Tin",
+    "type": "e",
+    "region": "near-east",
+    "featured": false,
+    "description": "Assyrian merchants at Kanesh (Kültepe) carry tin to Anatolia for bronze",
+    "note": "Clay tablets from Kanesh record Assyrian merchants shipping tin and textiles. The tin's ultimate source is unknown, with Central Asia and Iran proposed."
+  },
+  {
+    "id": "east-asia-bronze-1700bce",
+    "year": -1700,
+    "topic": "Bronze",
+    "type": "m",
+    "region": "east-asia",
+    "featured": true,
+    "description": "Piece-mold casting of ritual vessels at Erlitou, then Shang",
+    "note": "Erlitou foundry remains show piece-mold casting. Whether Erlitou was the Xia dynasty is debated, but the metalwork is not in question."
+  },
+  {
+    "id": "scandinavia-bronze-1700bce",
+    "year": -1700,
+    "topic": "Bronze",
+    "type": "m",
+    "region": "scandinavia",
+    "featured": true,
+    "description": "Nordic Bronze Age: imported copper and tin cast into sun-chariots, lurs and weapons",
+    "note": "Lead isotope studies trace much of the copper to southern and central Europe, including the Alps and Iberia. Scandinavia has almost no usable ore of its own."
+  },
+  {
+    "id": "near-east-iron-1400bce",
+    "year": -1400,
+    "topic": "Iron",
+    "type": "m",
+    "region": "near-east",
+    "featured": true,
+    "description": "Regular iron smelting, Hittite Anatolia and nearby Near East",
+    "note": "Older accounts credit the Hittites with a monopoly on ironworking. Most scholars now reject that. Iron stayed rare and costly in this period.",
+    "debated": true
+  },
+  {
+    "id": "scandinavia-bronze-1400bce",
+    "year": -1400,
+    "topic": "Bronze",
+    "type": "m",
+    "region": "scandinavia",
+    "featured": false,
+    "description": "Trundholm sun chariot, Denmark: cast bronze with gold foil",
+    "note": "Found in a bog on Zealand in 1902. The disc was cast in bronze and covered with gold foil on one face."
+  },
+  {
+    "id": "africa-iron-1323bce",
+    "year": -1323,
+    "topic": "Iron",
+    "type": "u",
+    "region": "africa",
+    "featured": false,
+    "description": "Tutankhamun is buried with a dagger of meteoritic iron",
+    "note": "X-ray analysis in 2016 found nickel and cobalt in the blade consistent with a meteorite."
+  },
+  {
+    "id": "south-asia-iron-1300bce",
+    "year": -1300,
+    "topic": "Iron",
+    "type": "m",
+    "region": "south-asia",
+    "featured": true,
+    "description": "Early iron smelting in the Ganges plains and Deccan",
+    "note": "Sites such as Malhar and Raja Nala ka Tila have been dated as early as 1800 to 1000 BCE. Not all scholars accept the earliest dates.",
+    "debated": true
+  },
+  {
+    "id": "near-east-iron-1200bce",
+    "year": -1200,
+    "topic": "Iron",
+    "type": "e",
+    "region": "near-east",
+    "featured": false,
+    "description": "Iron spreads across the eastern Mediterranean as Late Bronze Age networks collapse (causes debated)",
+    "note": "Why iron spread so widely after 1200 BCE is argued. Disrupted tin supplies and gradual improvements in making steel from iron are both proposed.",
+    "debated": true
+  },
+  {
+    "id": "east-asia-bronze-1200bce",
+    "year": -1200,
+    "topic": "Bronze",
+    "type": "m",
+    "region": "east-asia",
+    "featured": false,
+    "description": "Shang foundries cast huge ritual vessels, such as the Houmuwu ding of about 830 kg",
+    "note": "The vessel was found at Anyang in 1939. It was formerly called the Simuwu ding, and weighs about 832 kilograms."
+  },
+  {
+    "id": "east-asia-bronze-1200bce-2",
+    "year": -1200,
+    "topic": "Bronze",
+    "type": "m",
+    "region": "east-asia",
+    "featured": false,
+    "description": "Sanxingdui, Sichuan: monumental bronze masks and a bronze tree",
+    "note": "The sacrificial pits were found in 1986. The culture left no known writing, so its identity and connections remain unclear."
+  },
+  {
+    "id": "scandinavia-bronze-1000bce",
+    "year": -1000,
+    "topic": "Bronze",
+    "type": "m",
+    "region": "scandinavia",
+    "featured": false,
+    "description": "Lost-wax cast bronze lurs, paired horns made across Denmark and southern Sweden",
+    "note": "Lurs are usually found in pairs in bogs, probably as offerings. The Brudevælte hoard on Zealand, found in 1797, held six."
+  },
+  {
+    "id": "east-asia-bronze-1000bce",
+    "year": -1000,
+    "topic": "Bronze",
+    "type": "m",
+    "region": "east-asia",
+    "featured": false,
+    "description": "Bronze Age begins on the Korean peninsula",
+    "note": "Estimates for the start of Korea's Bronze Age range from about 1300 to 800 BCE, depending on region and scholar.",
+    "debated": true
+  },
+  {
+    "id": "americas-gold-900bce",
+    "year": -900,
+    "topic": "Gold",
+    "type": "m",
+    "region": "americas",
+    "featured": false,
+    "description": "Chavín de Huantar goldsmiths solder and emboss sheet gold",
+    "note": "Chavín smiths worked gold by hammering, embossing and soldering sheet metal."
+  },
+  {
+    "id": "africa-iron-800bce",
+    "year": -800,
+    "topic": "Iron",
+    "type": "m",
+    "region": "africa",
+    "featured": true,
+    "description": "Smelting in West and Central Africa (Termit, Nok), independently developed",
+    "note": "Some early radiocarbon dates from Niger, Nigeria and Cameroon are disputed because of possible old-wood or contamination problems. Whether sub-Saharan iron smelting arose independently or arrived from the north is argued.",
+    "debated": true
+  },
+  {
+    "id": "europe-iron-800bce",
+    "year": -800,
+    "topic": "Iron",
+    "type": "m",
+    "region": "europe",
+    "featured": false,
+    "description": "Hallstatt culture adopts iron in central Europe; La Tène follows around 450 BCE",
+    "note": "Hallstatt is named for a site in Austria and La Tène for one in Switzerland. Both names are used for periods of the European Iron Age."
+  },
+  {
+    "id": "europe-bronze-and-iron-700bce",
+    "year": -700,
+    "topic": "Bronze and iron",
+    "type": "e",
+    "region": "europe",
+    "featured": true,
+    "description": "Hesiod's Works and Days describes an Age of Bronze that came before iron.",
+    "note": "Hesiod's ages of man belong to myth, not history. He laments that he lives in the Age of Iron, a time of toil and hardship.",
+    "sources": [
+      {
+        "title": "Theoi, Hesiod, Works and Days (Evelyn-White translation)",
+        "url": "https://theoi.com/Text/HesiodWorksDays.html"
+      },
+      {
+        "title": "Wikisource, Works and Days (Evelyn-White)",
+        "url": "https://en.wikisource.org/wiki/Hesiod,_the_Homeric_Hymns_and_Homerica/Works_and_Days"
+      },
+      {
+        "title": "Wikipedia, Works and Days",
+        "url": "https://en.Wikipedia.com/wiki/Works_and_Days"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Their armour was of bronze, and their houses of bronze, and of bronze were their implements: there was no black iron.",
+        "attribution": "Hesiod, Works and Days (about 700 BCE), translated by H. G. Evelyn-White (1914)",
+        "url": "https://theoi.com/Text/HesiodWorksDays.html"
+      }
+    ]
+  },
+  {
+    "id": "africa-iron-600bce",
+    "year": -600,
+    "topic": "Iron",
+    "type": "m",
+    "region": "africa",
+    "featured": false,
+    "description": "Kushite iron-working grows at Meroë, Sudan, marked by huge slag heaps",
+    "note": "The old label \"Birmingham of Africa\" is criticized as overstating Meroë's output. The date of its iron industry is also debated.",
+    "debated": true
+  },
+  {
+    "id": "americas-platinum-600bce",
+    "year": -600,
+    "topic": "Platinum",
+    "type": "m",
+    "region": "americas",
+    "featured": false,
+    "description": "La Tolita-Tumaco (Ecuador, Colombia) sinter gold-platinum alloys",
+    "note": "Platinum melts far above the temperature of ancient furnaces. Smiths fused grains of platinum and gold, then hammered the result."
+  },
+  {
+    "id": "scandinavia-iron-500bce",
+    "year": -500,
+    "topic": "Iron",
+    "type": "m",
+    "region": "scandinavia",
+    "featured": true,
+    "description": "Bog-iron bloomery smelting begins in Denmark and southern Scandinavia",
+    "note": "Early production was small and local. Larger-scale production developed in later centuries."
+  },
+  {
+    "id": "east-asia-cast-iron-500bce",
+    "year": -500,
+    "topic": "Cast iron",
+    "type": "m",
+    "region": "east-asia",
+    "featured": true,
+    "description": "Blast-furnace cast iron in China, about 1,700 years before Europe",
+    "note": "The earliest cast iron dates vary by site, roughly from the sixth to the fifth century BCE."
+  },
+  {
+    "id": "europe-silver-483bce",
+    "year": -483,
+    "topic": "Silver",
+    "type": "e",
+    "region": "europe",
+    "featured": false,
+    "description": "Laurion silver mines fund the Athenian fleet that fights at Salamis",
+    "note": "Ancient writers say a rich silver strike at Laurion led Themistocles to persuade Athens to build a fleet."
+  },
+  {
+    "id": "east-asia-bronze-433bce",
+    "year": -433,
+    "topic": "Bronze",
+    "type": "m",
+    "region": "east-asia",
+    "featured": false,
+    "description": "Marquis Yi of Zeng is buried with 65 cast bronze bells",
+    "note": "The tomb at Suizhou, Hubei, was excavated in 1978. The bell set can play a wide range of notes."
+  },
+  {
+    "id": "africa-bronze-and-gold-430bce",
+    "year": -430,
+    "topic": "Bronze and gold",
+    "type": "e",
+    "region": "africa",
+    "featured": false,
+    "description": "Herodotus reports a story that, among the 'Ethiopians' south of Egypt, bronze was rarer than gold.",
+    "note": "Herodotus relays a tale about envoys sent to the 'long-lived Ethiopians', the Greek name for peoples south of Egypt. It is a traveler's story, not evidence of local metal supplies, and is treated as a legend.",
+    "sources": [
+      {
+        "title": "Lexundria, Herodotus, Histories 3.23 (Macaulay translation)",
+        "url": "https://lexundria.com/hdt/3.23/mcly"
+      },
+      {
+        "title": "Elpenor, Herodotus, History Book 3 (Macaulay translation)",
+        "url": "https://www.ellopos.net/elpenor/greek-texts/ancient-greece/herodotus/history-3.asp?pg=13"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "there all were bound in fetters of gold. Now among these Ethiopians bronze is the rarest and most precious of all things.",
+        "attribution": "Herodotus, Histories 3.23 (about 430 BCE), translated by G. C. Macaulay",
+        "url": "https://lexundria.com/hdt/3.23/mcly"
+      }
+    ]
+  },
+  {
+    "id": "south-asia-steel-300bce",
+    "year": -300,
+    "topic": "Steel",
+    "type": "m",
+    "region": "south-asia",
+    "featured": true,
+    "description": "Wootz crucible steel produced in southern India",
+    "note": "Remains of crucible steel making come from sites in Tamil Nadu, including Kodumanal. The date of its first appearance is debated, and crucible steel traditions also existed in Central Asia.",
+    "debated": true
+  },
+  {
+    "id": "east-asia-iron-300bce",
+    "year": -300,
+    "topic": "Iron",
+    "type": "m",
+    "region": "east-asia",
+    "featured": false,
+    "description": "Bronze and iron arrive together in Japan with the Yayoi culture",
+    "note": "Iron tools in early Yayoi Japan were largely imported. Local smelting came later, and large-scale production is usually placed in the sixth century CE or after."
+  },
+  {
+    "id": "east-asia-iron-300bce-mencius",
+    "year": -300,
+    "topic": "Iron",
+    "type": "e",
+    "region": "east-asia",
+    "featured": false,
+    "description": "The philosopher Mencius takes it for granted that farmers plough with iron shares.",
+    "note": "Mencius lived in the fourth and third centuries BCE. James Legge's commentary says the plough share, originally of wood, had come to be made of iron by Mencius's time.",
+    "sources": [
+      {
+        "title": "Sacred Texts, The Works of Mencius, Book 3 (Legge translation)",
+        "url": "https://sacred-texts.com/cfu/menc/menc10.htm"
+      },
+      {
+        "title": "Chinese Text Project, Mengzi, Teng Wen Gong I (with Legge translation)",
+        "url": "https://ctext.org/mengzi/teng-wen-gong-i"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Does Hsü cook his food in boilers and earthenware pans, and does he plough with an iron share?",
+        "attribution": "Mencius, Teng Wen Gong I, translated by James Legge (1861)",
+        "url": "https://sacred-texts.com/cfu/menc/menc10.htm"
+      }
+    ]
+  },
+  {
+    "id": "south-asia-metals-300bce-arthashastra",
+    "year": -300,
+    "topic": "Copper, lead, tin and bronze",
+    "type": "e",
+    "region": "south-asia",
+    "featured": false,
+    "debated": true,
+    "description": "The Arthashastra describes a state official who oversees the manufacture of metals.",
+    "note": "Tradition ties the text to the period 321 to 296 BCE and to Kautilya. Its date and authorship are debated, and the preface to one edition lists arguments that it is not Kautilya's own work.",
+    "sources": [
+      {
+        "title": "Wisdomlib, Kautilya Arthashastra (Shamasastry translation), Book 2",
+        "url": "https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc366058.html"
+      },
+      {
+        "title": "Wisdomlib, Kautilya Arthashastra, preface to the third edition",
+        "url": "https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc365575.html"
+      },
+      {
+        "title": "Swaveda, Arthashastra, Book 2, Chapter XVII (Shamasastry 1915)",
+        "url": "https://www.swaveda.com/texts/arthashastra/47/"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "The superintendent of metals shall carry on the manufacture of copper, lead, tin, ...",
+        "attribution": "Kautilya, Arthashastra, Book 2, translated by R. Shamasastry (1915)",
+        "url": "https://www.wisdomlib.org/hinduism/book/kautilya-arthashastra/d/doc366058.html"
+      }
+    ]
+  },
+  {
+    "id": "east-asia-iron-119bce",
+    "year": -119,
+    "topic": "Iron",
+    "type": "e",
+    "region": "east-asia",
+    "featured": false,
+    "description": "Han state takes control of iron and salt production",
+    "note": "The policy was debated in the Discourses on Salt and Iron of 81 BCE."
+  },
+  {
+    "id": "europe-copper-bronze-and-iron-55bce",
+    "year": -55,
+    "topic": "Copper, bronze and iron",
+    "type": "e",
+    "region": "europe",
+    "featured": true,
+    "description": "Lucretius sketches the order in which weapons and tools were made: stone, then copper, then iron.",
+    "note": "Lucretius, who died around 55 BCE, is believed to be the first to propose a succession of stone, then copper and bronze, then iron. He appears to treat copper and bronze as the same.",
+    "sources": [
+      {
+        "title": "Perseids, Lucretius, De Rerum Natura (W. E. Leonard translation, 1916)",
+        "url": "https://cts.perseids.org/read/latinLit/phi0550/phi001/perseus-eng1/5.1194-6.323"
+      },
+      {
+        "title": "Wikipedia, Lucretius",
+        "url": "https://en.wikipedia.org/wiki/Lucretius"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Thereafter force of iron / And copper discovered was; and copper's use / Was known ere iron's, since more tractable / Its nature is and its abundance more.",
+        "attribution": "Lucretius, De Rerum Natura, Book V (about 55 BCE), translated by William Ellery Leonard (1916)",
+        "url": "https://cts.perseids.org/read/latinLit/phi0550/phi001/perseus-eng1/5.1194-6.323"
+      }
+    ]
+  },
+  {
+    "id": "europe-brass-1bce",
+    "year": -1,
+    "topic": "Brass",
+    "type": "m",
+    "region": "europe",
+    "featured": true,
+    "description": "Copper and zinc ore cemented into brass by Romans",
+    "note": "Brass was used for Roman coins from the reforms of Augustus, around 23 BCE."
+  },
+  {
+    "id": "africa-steel-1ce",
+    "year": 1,
+    "topic": "Steel",
+    "type": "m",
+    "region": "africa",
+    "featured": false,
+    "description": "Haya furnaces near Lake Victoria reportedly make carbon steel with preheated air (dating debated)",
+    "note": "The claim comes from experiments and fieldwork by Peter Schmidt and Donald Avery in the 1970s. Both the dating and the interpretation have been challenged.",
+    "debated": true
+  },
+  {
+    "id": "europe-gold-silver-100ce",
+    "year": 100,
+    "topic": "Gold, silver",
+    "type": "m",
+    "region": "europe",
+    "featured": false,
+    "description": "Romans run hydraulic mining at scale in Iberia",
+    "note": "Las Médulas in northwestern Spain is the best-known Roman gold mine. Water was brought by long aqueducts to wash away rock."
+  },
+  {
+    "id": "americas-gold-300ce",
+    "year": 300,
+    "topic": "Gold",
+    "type": "m",
+    "region": "americas",
+    "featured": false,
+    "description": "Moche goldsmiths at Sipán gild copper and cast gold, silver and copper masterworks",
+    "note": "The royal tomb at Sipán, Peru, was found intact in 1987."
+  },
+  {
+    "id": "scandinavia-gold-400ce",
+    "year": 400,
+    "topic": "Gold",
+    "type": "m",
+    "region": "scandinavia",
+    "featured": false,
+    "description": "Gold bracteates and the Gallehus horns, made from gold of Roman origin",
+    "note": "The two Gallehus horns were found in 1639 and 1734 and stolen and melted down in 1802. Only copies survive."
+  },
+  {
+    "id": "south-asia-iron-400ce",
+    "year": 400,
+    "topic": "Iron",
+    "type": "m",
+    "region": "south-asia",
+    "featured": false,
+    "description": "Delhi Iron Pillar: a forge-welded wrought iron column of over six tonnes",
+    "note": "The pillar is usually dated by its inscription to the Gupta period. Its resistance to rust is attributed to phosphorus-rich iron and a protective surface layer."
+  },
+  {
+    "id": "east-asia-steel-550ce",
+    "year": 550,
+    "topic": "Steel",
+    "type": "m",
+    "region": "east-asia",
+    "featured": false,
+    "description": "Tatara furnaces make tamahagane steel for Japanese swords (from about the 6th century)",
+    "note": "Sources vary on when tatara smelting began, and the method matured over the medieval period.",
+    "debated": true
+  },
+  {
+    "id": "americas-copper-600ce",
+    "year": 600,
+    "topic": "Copper",
+    "type": "m",
+    "region": "americas",
+    "featured": true,
+    "description": "West Mexico adopts copper and silver working via sea contact with the Andes",
+    "note": "Parallels in technique suggest contact by sea between the Andes and West Mexico. This is an inference, not a documented connection, and some scholars question it.",
+    "debated": true
+  },
+  {
+    "id": "americas-bronze-700ce",
+    "year": 700,
+    "topic": "Bronze",
+    "type": "m",
+    "region": "americas",
+    "featured": true,
+    "description": "Andean arsenical bronze (Wari, Tiwanaku); tin bronze under the Inca",
+    "note": "Wari and Tiwanaku bronzes used arsenical copper. Tin bronze spread later and was standard under the Inca."
+  },
+  {
+    "id": "scandinavia-silver-793ce",
+    "year": 793,
+    "topic": "Silver",
+    "type": "e",
+    "region": "scandinavia",
+    "featured": false,
+    "description": "Viking Age begins; Arab dirhams arrive via Volga routes and circulate as hacksilver",
+    "note": "793 CE, the raid on Lindisfarne, is the traditional start of the Viking Age. Gotland alone has produced tens of thousands of dirhams."
+  },
+  {
+    "id": "scandinavia-steel-800ce",
+    "year": 800,
+    "topic": "Steel",
+    "type": "m",
+    "region": "scandinavia",
+    "featured": true,
+    "description": "Viking smiths pattern-weld blades; imported Frankish Ulfberht swords use high-carbon steel",
+    "note": "About 170 Ulfberht swords survive, dating from roughly the ninth to eleventh centuries. Where each was made is debated, and many later copies are of poorer steel.",
+    "debated": true
+  },
+  {
+    "id": "africa-bronze-900ce",
+    "year": 900,
+    "topic": "Bronze",
+    "type": "m",
+    "region": "africa",
+    "featured": false,
+    "description": "Igbo-Ukwu, Nigeria: lost-wax cast leaded bronze of great complexity",
+    "note": "Found in 1938 and excavated by Thurstan Shaw in 1959 and 1960. The finds date to about the ninth century."
+  },
+  {
+    "id": "americas-copper-900ce",
+    "year": 900,
+    "topic": "Copper",
+    "type": "m",
+    "region": "americas",
+    "featured": false,
+    "description": "Sicán smelters in northern Peru make arsenical bronze in bulk",
+    "note": "The Sicán culture was centered at Batán Grande. Smelting there is documented in the archaeological record on an industrial scale."
+  },
+  {
+    "id": "scandinavia-iron-1000ce",
+    "year": 1000,
+    "topic": "Iron",
+    "type": "m",
+    "region": "scandinavia",
+    "featured": false,
+    "description": "Mästermyr tool chest, Gotland: a Viking smith's complete toolkit",
+    "note": "Found in a bog on Gotland in 1936. The chest held over 200 tools and objects."
+  },
+  {
+    "id": "east-asia-iron-1078ce",
+    "year": 1078,
+    "topic": "Iron",
+    "type": "m",
+    "region": "east-asia",
+    "featured": false,
+    "description": "Song dynasty iron output estimated above 100,000 tonnes a year (estimates vary)",
+    "note": "Robert Hartwell's estimate of about 125,000 tonnes is contested, and other estimates are lower. Either way, output was exceptional for the time.",
+    "debated": true
+  },
+  {
+    "id": "south-asia-zinc-1100ce",
+    "year": 1100,
+    "topic": "Zinc",
+    "type": "m",
+    "region": "south-asia",
+    "featured": true,
+    "description": "Zinc distilled at Zawar, Rajasthan, the first large-scale zinc production",
+    "note": "Dates for the earliest distillation at Zawar vary, and some scholars propose earlier ones.",
+    "debated": true
+  },
+  {
+    "id": "scandinavia-iron-1150ce",
+    "year": 1150,
+    "topic": "Iron",
+    "type": "m",
+    "region": "scandinavia",
+    "featured": false,
+    "description": "Lapphyttan, Sweden: among Europe's earliest known blast furnaces",
+    "note": "Lapphyttan, near Norberg, operated roughly from 1150 to 1350."
+  },
+  {
+    "id": "africa-brass-1200ce",
+    "year": 1200,
+    "topic": "Brass",
+    "type": "m",
+    "region": "africa",
+    "featured": false,
+    "description": "Ife and later Benin cast portrait heads and plaques in brass and copper alloys",
+    "note": "Ife heads date from roughly the twelfth to fifteenth centuries. Benin plaques are mostly sixteenth and seventeenth century, made partly from European brass imported by Portuguese traders."
+  },
+  {
+    "id": "scandinavia-gold-and-iron-1270ce",
+    "year": 1270,
+    "topic": "Gold and iron",
+    "type": "e",
+    "region": "scandinavia",
+    "featured": false,
+    "description": "The Poetic Edda preserves the Lay of Völund, a legend of a master smith.",
+    "note": "The Lay of Völund survives complete only in the Codex Regius, a thirteenth-century Icelandic manuscript. The smith's legend is older and was known in Anglo-Saxon England.",
+    "sources": [
+      {
+        "title": "Sacred Texts, The Poetic Edda, Völundarkvitha (Bellows translation)",
+        "url": "https://sacred-texts.com/neu/poe/poe17.htm"
+      },
+      {
+        "title": "Open Book Publishers, The Poetic Edda, Vǫlundarkviða",
+        "url": "https://books.openbookpublishers.com/10.11647/obp.0308/ch10.xhtml"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "Red gold he fashioned with fairest gems, / And rings he strung on ropes of bast;",
+        "attribution": "Völundarkviða (Lay of Völund), Poetic Edda, translated by Henry Adams Bellows",
+        "url": "https://sacred-texts.com/neu/poe/poe17.htm"
+      }
+    ]
+  },
+  {
+    "id": "scandinavia-copper-1288ce",
+    "year": 1288,
+    "topic": "Copper",
+    "type": "m",
+    "region": "scandinavia",
+    "featured": true,
+    "description": "First written record of the great Falun copper mine, Sweden",
+    "note": "The record is a charter that includes one of the oldest known documents of share ownership in a mining company."
+  },
+  {
+    "id": "africa-gold-1324ce",
+    "year": 1324,
+    "topic": "Gold",
+    "type": "e",
+    "region": "africa",
+    "featured": false,
+    "description": "Mansa Musa of Mali's pilgrimage displays West African gold wealth",
+    "note": "Contemporary Arab writers report that Mansa Musa's gifts in Cairo lowered the price of gold for years."
+  },
+  {
+    "id": "europe-iron-1400ce",
+    "year": 1400,
+    "topic": "Iron",
+    "type": "m",
+    "region": "europe",
+    "featured": false,
+    "description": "Blast furnaces spread across western Europe, making cast iron routine",
+    "note": "Blast furnaces appeared earlier in places such as Sweden but became common across western Europe by the fifteenth century."
+  },
+  {
+    "id": "south-asia-zinc-1400ce",
+    "year": 1400,
+    "topic": "Zinc",
+    "type": "m",
+    "region": "south-asia",
+    "featured": false,
+    "description": "Bidriware: zinc-alloy objects with silver inlay develops at Bidar in the Deccan",
+    "note": "The Bidar craft is named for its city. Objects are darkened with a soil treatment and inlaid with silver."
+  },
+  {
+    "id": "americas-bronze-1450ce",
+    "year": 1450,
+    "topic": "Bronze",
+    "type": "m",
+    "region": "americas",
+    "featured": false,
+    "description": "The Inca Empire standardizes tin bronze for tools and weapons",
+    "note": "Inca expansion began in the 1430s. Tin for bronze came from sources in the southern Andes."
+  },
+  {
+    "id": "east-asia-zinc-1500ce",
+    "year": 1500,
+    "topic": "Zinc",
+    "type": "m",
+    "region": "east-asia",
+    "featured": false,
+    "description": "Large-scale zinc smelting in Ming China",
+    "note": "Chinese metallic zinc, called tutenag in Europe, was exported by sea in the seventeenth century."
+  },
+  {
+    "id": "americas-gold-and-silver-1520ce",
+    "year": 1520,
+    "topic": "Gold and silver",
+    "type": "e",
+    "region": "americas",
+    "featured": true,
+    "description": "Albrecht Dürer sees Aztec gold and silver treasure on display in Brussels.",
+    "note": "Dürer wrote his diary entry on 27 August 1520. The treasure had been sent by Hernán Cortés to Charles V. The Met notes that the cartwheels of gold and silver and the other precious pieces were later melted down.",
+    "sources": [
+      {
+        "title": "The History Blog, Dürer's diary entry and Aztec gold (19th-century English translation)",
+        "url": "https://www.thehistoryblog.com/?p=61616"
+      },
+      {
+        "title": "Metropolitan Museum of Art, Gold of the Indies",
+        "url": "https://www.metmuseum.org/toah/hd/ingd/hd_ingd.htm"
+      },
+      {
+        "title": "German History Intersections, Dürer's response to viewing Aztec gold (1520)",
+        "url": "https://germanhistory-intersections.org/en/germanness/ghis:document-275"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "A sun all of gold, a whole fathom broad, and a moon, too, of silver, of the same size",
+        "attribution": "Albrecht Dürer, diary of his journey to the Netherlands, 27 August 1520 (19th-century English translation)",
+        "url": "https://www.thehistoryblog.com/?p=61616"
+      }
+    ]
+  },
+  {
+    "id": "americas-silver-1545ce",
+    "year": 1545,
+    "topic": "Silver",
+    "type": "e",
+    "region": "americas",
+    "featured": false,
+    "description": "Potosí, Bolivia, opens and the colonial silver boom reshapes world trade",
+    "note": "Mining at Cerro Rico relied on forced Indigenous labor under the mita system. Mercury amalgamation was introduced in 1572."
+  },
+  {
+    "id": "europe-de-re-metallica-1556ce",
+    "year": 1556,
+    "topic": "All metals",
+    "type": "e",
+    "region": "europe",
+    "featured": true,
+    "description": "Georgius Agricola's De re metallica sets out mining and smelting in twelve books.",
+    "note": "The book was published a year after Agricola's death, and remained a standard treatise on mining and smelting for more than a century. The English translation by Herbert and Lou Henry Hoover appeared in 1912.",
+    "sources": [
+      {
+        "title": "Project Gutenberg, De Re Metallica (Hoover translation, 1912)",
+        "url": "https://gutenberg.org/cache/epub/38015/pg38015-images.html"
+      },
+      {
+        "title": "e-rara, De re metallica, page text (Hoover translation)",
+        "url": "https://www.e-rara.ch/ebs/content/pagetext/28966227"
+      },
+      {
+        "title": "Wikipedia, De re metallica",
+        "url": "https://Www.Wikipedia.org/wiki/De_re_metallica"
+      }
+    ],
+    "quotes": [
+      {
+        "text": "If we remove metals from the service of man, all methods of protecting and sustaining health and more carefully preserving the course of life are done away with.",
+        "attribution": "Georgius Agricola, De re metallica, Book I (1556), translated by Herbert and Lou Henry Hoover (1912)",
+        "url": "https://www.e-rara.ch/ebs/content/pagetext/28966227"
+      }
+    ]
+  },
+  {
+    "id": "scandinavia-silver-1623ce",
+    "year": 1623,
+    "topic": "Silver",
+    "type": "m",
+    "region": "scandinavia",
+    "featured": false,
+    "description": "Kongsberg silver mine opens in Norway",
+    "note": "The mine operated until 1957."
+  },
+  {
+    "id": "scandinavia-iron-1650ce",
+    "year": 1650,
+    "topic": "Iron",
+    "type": "e",
+    "region": "scandinavia",
+    "featured": false,
+    "description": "Sweden becomes Europe's leading exporter of bar iron"
+  },
+  {
+    "id": "europe-iron-1709ce",
+    "year": 1709,
+    "topic": "Iron",
+    "type": "m",
+    "region": "europe",
+    "featured": false,
+    "description": "Abraham Darby smelts iron with coke at Coalbrookdale, England",
+    "note": "Wider adoption of coke smelting took decades."
+  },
+  {
+    "id": "europe-steel-1856ce",
+    "year": 1856,
+    "topic": "Steel",
+    "type": "m",
+    "region": "europe",
+    "featured": true,
+    "description": "Bessemer process makes steel cheaply at industrial scale",
+    "note": "William Kelly in the United States claimed to have developed a similar process independently."
+  },
+  {
+    "id": "europe-aluminium-1886ce",
+    "year": 1886,
+    "topic": "Aluminium",
+    "type": "m",
+    "region": "europe",
+    "featured": true,
+    "description": "Hall-Héroult electrolysis, independently by Hall in the US and Héroult in France",
+    "note": "Aluminium was first isolated in 1825 but remained expensive until electrolysis made it cheap."
+  }
+]

@@ -1,0 +1,223 @@
+[
+  {
+    "id": "near-east",
+    "name": "Near East and Anatolia",
+    "short": "Near East",
+    "color": "#BA7517",
+    "intro": "The Near East and Anatolia hold the oldest evidence of metal use anywhere. Early farming communities at sites such as Çayönü cold-hammered native copper by about 9000 BCE, and by the fifth millennium BCE smelters in Iran and the Levant were extracting copper from ore. Bronze and early iron followed in the same region, driven by long-distance trade in tin.",
+    "techniques": [
+      {
+        "title": "Lost-wax casting.",
+        "text": "The Nahal Mishmar hoard shows copper cast around wax models by about 4000 BCE."
+      },
+      {
+        "title": "Alloying.",
+        "text": "Arsenical bronze came first. Tin bronze followed once tin routes through Afghanistan and Anatolia opened."
+      },
+      {
+        "title": "Cupellation.",
+        "text": "Lead ore is heated in a current of air, leaving silver behind."
+      },
+      {
+        "title": "Iron.",
+        "text": "Hittite and neighboring smiths worked iron in quantity from about 1400 BCE."
+      }
+    ],
+    "whyItMattered": "Bronze Age states depended on tin supply lines that ran for thousands of kilometers. Disruption of that network is one proposed factor in the collapse of the Late Bronze Age around 1200 BCE, a link historians still debate.",
+    "summary": {
+      "firstUse": "~9000 BCE: native copper",
+      "firstManufacture": "~5000 BCE: copper smelting (Iran)",
+      "notable": "Silver cupellation, bronze, early large-scale iron"
+    }
+  },
+  {
+    "id": "europe",
+    "name": "Europe",
+    "short": "Europe",
+    "color": "#378ADD",
+    "intro": "Europe's metal story begins in the Balkans, where Vinča-culture communities were smelting copper by about 5000 BCE and the Varna cemetery holds the oldest large collection of worked gold. Later cultures spread bronze and then iron across the continent, Greeks and Romans organized mining on an industrial scale, and the Industrial Revolution rebuilt iron and steel production. Scandinavia has its own page.",
+    "techniques": [
+      {
+        "title": "Mountain copper.",
+        "text": "Ötzi's axe (about 3300 BCE) was cast from copper smelted in what is now Tuscany."
+      },
+      {
+        "title": "Roman mining.",
+        "text": "Hydraulic methods moved water through mountains to expose gold and wash ore."
+      },
+      {
+        "title": "Coke smelting.",
+        "text": "Darby's method in 1709 freed ironmaking from dependence on charcoal."
+      },
+      {
+        "title": "Electrolysis.",
+        "text": "Aluminium, once rarer than gold, became cheap after 1886."
+      }
+    ],
+    "whyItMattered": "Late medieval blast furnaces, coke smelting and Bessemer steel turned iron from a craft material into the base of an industrial economy.",
+    "summary": {
+      "firstUse": "~4600 BCE: gold (Varna)",
+      "firstManufacture": "~5000 BCE: copper smelting (Balkans)",
+      "notable": "Brass, coke iron, Bessemer steel, aluminium"
+    }
+  },
+  {
+    "id": "scandinavia",
+    "name": "Scandinavia and the Viking world",
+    "short": "Scandinavia",
+    "color": "#639922",
+    "intro": "Scandinavia has little native copper or tin, so Bronze Age Scandinavians imported nearly all their metal from central Europe and beyond, then cast it into striking objects such as the Trundholm sun chariot and the bronze lurs. Iron changed that. From about 500 BCE smiths smelted local bog iron, and by the Viking Age iron tools, weapons and ship fittings were everywhere. Silver arrived by trade, and later Sweden and Norway became major mining powers.",
+    "techniques": [
+      {
+        "title": "Bog-iron bloomeries.",
+        "text": "Iron-rich bog ore was smelted in small clay furnaces to produce a spongy bloom, then hammered into bars."
+      },
+      {
+        "title": "Pattern welding.",
+        "text": "Smiths twisted and forged iron rods of differing carbon content together into patterned sword blades."
+      },
+      {
+        "title": "Ulfberht swords.",
+        "text": "Blades inscribed +VLFBERH+T were made in Frankish lands, not Scandinavia, and some used unusually high-carbon steel. Vikings prized and imported them."
+      },
+      {
+        "title": "Hacksilver economy.",
+        "text": "Coins and jewelry were cut up and weighed as currency, much of it Arab silver."
+      },
+      {
+        "title": "Clinker ships.",
+        "text": "Vessels such as the Gokstad ship were held together with thousands of iron rivets."
+      }
+    ],
+    "whyItMattered": "Swedish copper from Falun and bar iron from the Bergslagen district made Scandinavia a key metal supplier to early modern Europe, helping to fund Sweden's seventeenth-century military power.",
+    "summary": {
+      "firstUse": "Bronze Age imports from ~1700 BCE",
+      "firstManufacture": "~1700 BCE: bronze casting; ~500 BCE: bog iron",
+      "notable": "Ulfberht-era steel, Falun copper, Swedish bar iron"
+    }
+  },
+  {
+    "id": "africa",
+    "name": "Africa",
+    "short": "Africa",
+    "color": "#D85A30",
+    "intro": "Africa shows both early adoption and independent invention. Egypt mined copper in Sinai and gold in Nubia, and used meteoritic iron for rare ceremonial objects. South of the Sahara, iron smelting appears by about 800 BCE in West and Central Africa and soon after in the Great Lakes region. Many archaeologists argue it arose independently rather than spreading from the Near East, though the question remains debated.",
+    "techniques": [
+      {
+        "title": "Forced-draft bloomeries.",
+        "text": "African furnaces used bellows and tuyères to reach smelting temperatures."
+      },
+      {
+        "title": "Lost-wax casting.",
+        "text": "Igbo-Ukwu, Ife and Benin produced some of the finest cast metalwork anywhere."
+      },
+      {
+        "title": "Gold trade.",
+        "text": "Trans-Saharan routes carried West African gold north for centuries. Mapungubwe and Great Zimbabwe also traded gold toward the Indian Ocean."
+      },
+      {
+        "title": "Haya steel.",
+        "text": "Furnaces in Tanzania reportedly used preheated air to reach carbon steel. The dating is disputed."
+      }
+    ],
+    "whyItMattered": "Iron tools helped farming societies clear land and expand, notably in the Bantu migrations, although archaeologists debate how closely metalworking and migration were linked.",
+    "summary": {
+      "firstUse": "~3200 BCE: meteoritic iron",
+      "firstManufacture": "~800 BCE: iron smelting",
+      "notable": "Independently developed iron smelting"
+    }
+  },
+  {
+    "id": "south-asia",
+    "name": "South Asia",
+    "short": "South Asia",
+    "color": "#7F77DD",
+    "intro": "South Asian metallurgy runs from early copper working at Mehrgarh through Indus Valley bronze to some of the ancient world's most prized steel. Iron smelting is attested in the Ganges plains and the Deccan by roughly 1300 BCE, and crucible steel known as wootz was made in southern India by about 300 BCE. Later, Zawar in Rajasthan became the first known site of large-scale zinc distillation.",
+    "techniques": [
+      {
+        "title": "Wootz steel.",
+        "text": "Iron and carbon-rich material were sealed in crucibles and melted. The ingots were exported to the Middle East and were a source of the patterned blades later called Damascus steel."
+      },
+      {
+        "title": "Indus casting.",
+        "text": "The Dancing Girl of Mohenjo-daro was cast by the lost-wax method."
+      },
+      {
+        "title": "Delhi Iron Pillar.",
+        "text": "A forge-welded column of over six tonnes, known for resisting corrosion."
+      },
+      {
+        "title": "Zinc distillation.",
+        "text": "Retorts condensed zinc vapor, a feat difficult because zinc boils below the temperature it is reduced at."
+      }
+    ],
+    "whyItMattered": "Zinc distillation gave South Asia a long lead in producing pure zinc. Europe learned to make it commercially only in the eighteenth century.",
+    "summary": {
+      "firstUse": "Not separately dated here",
+      "firstManufacture": "~1300 BCE: iron",
+      "notable": "Wootz steel, zinc distillation"
+    }
+  },
+  {
+    "id": "east-asia",
+    "name": "East Asia",
+    "short": "East Asia",
+    "color": "#1D9E75",
+    "intro": "East Asian foundries took a distinctive path. Early copper and bronze working appears in Gansu around 3000 BCE, and by the Shang dynasty craftsmen were piece-mold casting huge ritual vessels. China then did something no other early culture did: it cast iron routinely from about the fifth century BCE, using furnaces hot enough to melt it. Korea and Japan received bronze and iron within a few centuries of each other.",
+    "techniques": [
+      {
+        "title": "Piece-mold casting.",
+        "text": "Clay molds built from sections allowed large, intricately decorated bronzes. Lost-wax casting also appears by the fifth century BCE."
+      },
+      {
+        "title": "Cast iron.",
+        "text": "Cast iron was decarburized to make wrought iron and steel, and combined with wrought iron in co-fusion steelmaking."
+      },
+      {
+        "title": "State control.",
+        "text": "The Han government ran iron and salt monopolies from 119 BCE."
+      },
+      {
+        "title": "Tatara.",
+        "text": "Japan's clay furnaces turned iron sand into tamahagane steel for swords."
+      }
+    ],
+    "whyItMattered": "Early cast iron let Chinese states mass-produce plowshares and weapons, supporting large farming populations and armies.",
+    "summary": {
+      "firstUse": "Not separately dated here",
+      "firstManufacture": "~1700 BCE: bronze casting",
+      "notable": "Cast iron by ~500 BCE"
+    }
+  },
+  {
+    "id": "americas",
+    "name": "The Americas",
+    "short": "Americas",
+    "color": "#D4537E",
+    "intro": "Metalworking in the Americas developed independently. In the Great Lakes, people hammered native copper for thousands of years without smelting it. In the Andes, gold working appears by about 2000 BCE, and Andean smiths went on to master alloys, gilding and bronze. Mesoamerican metalworking arrived later, around 600 CE, by contact with the Andes. Iron smelting was unknown before European contact.",
+    "techniques": [
+      {
+        "title": "Cold hammering and annealing.",
+        "text": "The Old Copper Complex shaped native copper without smelting."
+      },
+      {
+        "title": "Depletion gilding.",
+        "text": "Moche smiths removed copper from the surface of gold-copper alloys to leave a gold-rich skin."
+      },
+      {
+        "title": "Tumbaga.",
+        "text": "Gold-copper alloys were cast by lost-wax in Colombia, Panama and beyond."
+      },
+      {
+        "title": "Platinum sintering.",
+        "text": "La Tolita smiths fused platinum grains with gold, centuries before Europeans worked platinum."
+      }
+    ],
+    "whyItMattered": "Without iron, the Americas still produced some of the most sophisticated gold and silver work in the world. After 1492 its silver, especially from Potosí, flowed into global trade.",
+    "summary": {
+      "firstUse": "~4000 BCE: native copper",
+      "firstManufacture": "~600 CE: copper and silver, West Mexico",
+      "notable": "Andean gold from ~2000 BCE, later bronze"
+    }
+  }
+]

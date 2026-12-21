@@ -1,0 +1,27 @@
+{
+  "title": "Metals Across Cultures",
+  "lede": "When peoples first used metals, and when they learned to manufacture them. Metalworking began with shaping found metal, such as native copper, by hammering. The larger leap was manufacture: smelting ores, alloying, casting and refining.",
+  "types": {
+    "u": {
+      "label": "First use",
+      "blurb": "hollow circle: found or native metal shaped by hammering"
+    },
+    "m": {
+      "label": "Manufacture",
+      "blurb": "solid circle: smelting, alloying, casting, refining"
+    },
+    "e": {
+      "label": "Milestone",
+      "blurb": "diamond: a trade route, policy or landmark event"
+    }
+  },
+  "summaryHeadings": [
+    "Region",
+    "First use",
+    "First manufacture",
+    "Notable developments"
+  ],
+  "footer": "Dates are approximate and some are debated. Quotations are from public-domain translations and link to their sources. Content lives in data/*.json; see the README to edit it.",
+  "standaloneFile": "metals-timeline.html",
+  "requireNoteSources": false
+}

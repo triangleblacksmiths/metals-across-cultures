@@ -1,0 +1,13 @@
+{
+  "name": "metals-across-cultures",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A timeline of when cultures first used metals and began manufacturing them.",
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build-standalone.mjs",
+    "serve": "python3 -m http.server 8000"
+  },
+  "engines": { "node": ">=18" }
+}
